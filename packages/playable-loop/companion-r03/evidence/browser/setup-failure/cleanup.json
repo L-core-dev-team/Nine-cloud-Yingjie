@@ -1,0 +1,11 @@
+{
+  "scope": "first cross-exec setup attempt only",
+  "mainSession": 23010,
+  "companionSession": 15739,
+  "bothToolSessionsExited": true,
+  "gracefulMainHostResultPresent": false,
+  "ownedTemporaryDirectory": "/tmp/jx-transcendence-r02-8Wn3V5",
+  "existedAfterSessionExit": true,
+  "directoryRemoved": true,
+  "note": "First setup used separate executor loopback namespaces; no browser business action ran. Main graceful metadata was not produced on terminal interrupt; only its explicitly recorded owned temporary directory was removed afterward."
+}

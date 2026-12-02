@@ -1,0 +1,46 @@
+{
+  "status": "FAIL",
+  "startedAt": "2026-12-02T07:53:58.190Z",
+  "candidate": "UNAPPROVED_INTEGRATION_CANDIDATE",
+  "upstreamCheckout": {
+    "head": "b6ca59b9e0003203615e504c76c6b8cfd4eb5ac5",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519"
+  },
+  "externalModel": "NOT_RUN",
+  "generatedImage": "NOT_RUN",
+  "providerBoundary": "The owned upstream harness must disable providers; this runner checks deterministic narration on every action.",
+  "levels": [
+    "real main UI actions + authenticated HTTP + owner-provisioned PostgreSQL",
+    "real companion browser consuming the same save",
+    "one delayed, byte-identical real HTTP response"
+  ],
+  "checks": [],
+  "turns": [],
+  "screenshots": [
+    "failure-main.png",
+    "failure-companion.png"
+  ],
+  "pageErrors": [
+    {
+      "page": "main",
+      "name": "SecurityError",
+      "messageSha256": "e0ce408de329aa3d76d5933b37b0d30f20a6d6aaf6750af5c5300c579b6464a5"
+    }
+  ],
+  "companionSourceDigests": {
+    "adapter.mjs": "6a8a84899b63d301ff1fe4095b3ec0475e54f700dacf31e819761583719d565c",
+    "client.mjs": "d92f0f1cf21799d342ec7025a225739ea4df57a967aef4c085de33f252496e00",
+    "host.mjs": "6ffe786c9ce1573566814fc6327acc0553485a39900db7b9889841582e367ea1",
+    "candidate.json": "5052a5ff78b26138ac40e522f4fae48bfae0ccb65e3ff899dd9d08ebd0e38ee4",
+    "browser-journey.mjs": "0bc2a0f8b163394ffd0521f67936c0afddad2ba45da0e1a03ee86a38f7ec96ed"
+  },
+  "browser": "158.0.8127.0",
+  "failure": {
+    "phase": "first-save-through-main-ui",
+    "name": "Error",
+    "code": "BROWSER_OR_IO_FAILURE",
+    "messageSha256": "b56e993eaec64ab8925f7f543a202205d62b6cca4fdda5a9067e21cb0d172c4d"
+  },
+  "completedAt": "2026-12-02T07:53:58.665Z"
+}

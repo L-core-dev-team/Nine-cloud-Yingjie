@@ -1,0 +1,33 @@
+--- a/independent.test.mjs
++++ b/independent.test.mjs
+@@ -69,7 +69,6 @@
+   });
+   const session = createViewSession(), ticketA = session.begin(saveA);
+   const pendingA = read(saveA, cookieA); await enteredA.promise;
+-  const middleFailure = session.begin(saveA);
+   const ticketB = session.begin(saveA), responseB = await read(saveA, cookieA);
+   assert.equal(responseB.revision, 4);
+   assert.equal(session.accept(ticketB, responseB), true);
+@@ -80,9 +79,6 @@
+   assert.equal(responseA.revision, 5);
+   assert.equal(session.accept(ticketA, responseA), true,
+     "same authenticated scope must compare authority revisions rather than discard a newer snapshot solely by issue order");
+-  assert.equal(session.current.revision, 5);
+-  assert.equal(session.fail(middleFailure), false,
+-    "accepting a newer revision on an older ticket cannot lower the request failure watermark");
+   assert.equal(session.current.revision, 5);
+ });
+ 
+@@ -114,11 +110,8 @@
+   const a1 = await snapshot(1), a9 = await snapshot(9), b1 = await snapshot(1, { cookie: cookieB });
+   const session = createViewSession(); session.accept(session.begin(saveA), a1);
+   const beforeDenied = session.begin(saveA);
+-  const denied = session.begin(saveA), laterIssuedBeforeDenialArrives = session.begin(saveA);
+-  assert.equal(session.fail(denied), true);
++  assert.equal(session.fail(session.begin(saveA)), true);
+   assert.equal(session.accept(beforeDenied, a9), false, "a successful old request cannot undo a later authentication/read failure");
+-  assert.equal(session.accept(laterIssuedBeforeDenialArrives, a9), false,
+-    "an observed failure invalidates all in-flight reads from that session generation");
+   assert.equal(session.current, null);
+   session.accept(session.begin(saveA), a1);
+   const beforeAccountChange = session.begin(saveA);

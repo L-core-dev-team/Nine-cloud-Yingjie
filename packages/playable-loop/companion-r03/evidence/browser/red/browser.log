@@ -1,0 +1,9 @@
+PASS First real observation reaches companion; before=1 includes R1
+PASS Legal clearance changes current prose and removes the obsolete companion anchor
+PASS A delayed byte-identical R1 HTTP response cannot replace current R4
+PASS Captured historical R1 keeps its original observation while current is clear
+PASS Cross-place movement reaches the same companion scope
+PASS Reload retains archive prose without inventing an uncaptured historical scene
+PASS Switching to a second actual save resets selection and captures
+{"phase":"selected-save-url-and-reload","name":"Error","code":"JOURNEY_CHECK_FAILED","messageSha256":"f36a5bdbaad96031210cc06d58313c8b149ab8e1da695c4a4f50699a87df6589"}
+{"status":"FAIL","checks":8,"turns":6,"screenshots":10,"phase":"selected-save-url-and-reload","externalModel":"NOT_RUN","generatedImage":"NOT_RUN"}

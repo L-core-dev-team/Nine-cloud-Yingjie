@@ -1,0 +1,49 @@
+✖ I1 earlier-issued request may read a newer authority revision after the later request completes (10.534373ms)
+✖ I2 earlier-issued same-revision response can enrich null prose after publication without a new turn (2.097909ms)
+✔ I3 relaxing issue-order for one scope must not revive an invalidated session or another save (3.877118ms)
+✔ I4 current progress keeps captured history distinct from archive-only text and immutable original prose (3.888144ms)
+✔ I5 actual loopback proxy binds both reads to one captured cookie and rejects mixed public scopes before delivery (34.106809ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 3
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 257.726554
+
+✖ failing tests:
+
+test at packages/playable-loop/companion-r03/independent.test.mjs:60:1
+✖ I1 earlier-issued request may read a newer authority revision after the later request completes (10.534373ms)
+  AssertionError [ERR_ASSERTION]: same authenticated scope must compare authority revisions rather than discard a newer snapshot solely by issue order
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/independent.test.mjs:80:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at packages/playable-loop/companion-r03/independent.test.mjs:85:1
+✖ I2 earlier-issued same-revision response can enrich null prose after publication without a new turn (2.097909ms)
+  AssertionError [ERR_ASSERTION]: immutable null-to-text publication is new information even when the request was issued earlier
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/independent.test.mjs:102:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

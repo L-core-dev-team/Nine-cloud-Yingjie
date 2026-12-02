@@ -1,0 +1,10 @@
+PASS First real observation reaches companion; before=1 includes R1
+PASS Legal clearance changes current prose and removes the obsolete companion anchor
+PASS A delayed byte-identical R1 HTTP response cannot replace current R4
+PASS Captured historical R1 keeps its original observation while current is clear
+PASS Cross-place movement reaches the same companion scope
+PASS Reload retains archive prose without inventing an uncaptured historical scene
+PASS Switching to a second actual save resets selection and captures
+PASS Connecting a second save updates its URL and reloads that same save
+PASS Both real browser pages completed without uncaught page errors
+{"status":"PASS","checks":9,"turns":6,"screenshots":8,"phase":"selected-save-url-and-reload","externalModel":"NOT_RUN","generatedImage":"NOT_RUN"}

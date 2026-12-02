@@ -1,0 +1,24 @@
+{
+  "status": "UNAPPROVED_INTEGRATION_CANDIDATE",
+  "upstreamRepository": "L-core-dev-team/Nine-cloud",
+  "upstreamTree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+  "upstreamReferenceCommit": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+  "upstreamSourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519",
+  "upstreamSources": [
+    "apps/web/src/tianguang/director.ts",
+    "apps/api/src/routes/games.ts",
+    "apps/api/src/services/authoritative-game.ts",
+    "apps/api/src/services/player-world-view.ts",
+    "apps/api/src/services/prologue-v12-observation.ts",
+    "apps/api/src/services/story-archive.ts",
+    "packages/scene/src/index.ts",
+    "packages/content/src/prologue-v12.ts",
+    "packages/content/src/canon-runtime-v1.1-candidate.json"
+  ],
+  "upstreamOrigin": "http://127.0.0.1:18745",
+  "upstreamUiOrigin": "http://127.0.0.1:15175",
+  "port": 15275,
+  "ruleVersion": "prologue-v1.2-transcendence-r02-candidate",
+  "canonVersion": "prologue-canon-v1.1-candidate",
+  "canonArtifactHash": "sha256:04ace8867f5c52e70529a6c0f9a6eaaf647e8ab33dbcc095bd7c83e1f0b88395"
+}

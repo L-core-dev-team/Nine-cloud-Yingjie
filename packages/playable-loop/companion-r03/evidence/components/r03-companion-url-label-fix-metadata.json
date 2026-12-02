@@ -1,0 +1,15 @@
+{
+  "exitCode": 0,
+  "summary": [
+    "\u2139 tests 31",
+    "\u2139 pass 31",
+    "\u2139 fail 0",
+    "\u2139 skipped 0"
+  ],
+  "beforeClientSha256": "d92f0f1cf21799d342ec7025a225739ea4df57a967aef4c085de33f252496e00",
+  "afterClientSha256": "102ad0e896fbf1794acc558fd8562fc3fe8f1bd1be1516c2db156b24b5aa2e79",
+  "browserScriptUnchanged": true,
+  "browserScriptSha256": "0bc2a0f8b163394ffd0521f67936c0afddad2ba45da0e1a03ee86a38f7ec96ed",
+  "log": "/workspace/scratch/914b19e157a8/r03-companion-url-label-components-green.log",
+  "patch": "/workspace/scratch/914b19e157a8/r03-companion-url-label-fix.patch"
+}

@@ -1,0 +1,60 @@
+{
+  "classification": "INDEPENDENT_COMPONENT_AND_LOOPBACK_HTTP_ONLY",
+  "containsSessionCookieValues": false,
+  "originalProbeReconstructionSha256": "c827b8704a2cc4ef73f4190aac172a98f256d57e6adaca52dab77aa1772197a7",
+  "finalProbeSha256": "bf38fd7687f6e96a305e9aac41d9ba0f9564ffe2c4784eba2e96909bb5ada93c",
+  "files": {
+    "independent-review.md": {
+      "bytes": 6761,
+      "sha256": "314ff2590a36252daf77a504a5599d83494ead5dbd3fab4b592462d663001462"
+    },
+    "original-probe-from-final.patch": {
+      "bytes": 1822,
+      "sha256": "c2fde981f25026e2f9ac79ced7b8f63cee99817f6e5834c61ba6b50f2f44befd"
+    },
+    "r03-companion-independent-green-original.json": {
+      "bytes": 2742,
+      "sha256": "26ed6d93b85d990865edb9b4c1bded10e59035b5a3ed5435155035a664de1e1b"
+    },
+    "r03-companion-independent-green-original.log": {
+      "bytes": 707,
+      "sha256": "9de3a817f7fefe2d8d4bba67c44e21b0ad8ec4a363e978be428923ccad129b16"
+    },
+    "r03-companion-independent-green.json": {
+      "bytes": 2948,
+      "sha256": "6c91ba519a6738d955aa5de01a3cb6b6c2ccd3786d839539437fcf759e468917"
+    },
+    "r03-companion-independent-green.log": {
+      "bytes": 707,
+      "sha256": "f58a29100afc79475518f99b4b2e4f2bd2cab8d6bd5e8c9da1e5692ffc962f6c"
+    },
+    "r03-companion-independent-red.json": {
+      "bytes": 2742,
+      "sha256": "b85aad3efd2e47e426b3465c88f9e61da1161c89d807eae4ec254314c02daf95"
+    },
+    "r03-companion-independent-red.log": {
+      "bytes": 2344,
+      "sha256": "2c0dd20cde4c6f123ed1e0eaf8baf5500fba2b181be9f2aff79e83a52d6f90c3"
+    },
+    "r03-companion-order-fix.patch": {
+      "bytes": 3671,
+      "sha256": "476952d8e2ca0583f76f925c5196e4afdc7a26d3f530ec5b28b4c149ad31fc0c"
+    },
+    "red-fixture/adapter.mjs": {
+      "bytes": 6830,
+      "sha256": "6a8a84899b63d301ff1fe4095b3ec0475e54f700dacf31e819761583719d565c"
+    },
+    "red-fixture/candidate.json": {
+      "bytes": 983,
+      "sha256": "1de7628a311cefe4aa6dad14e97c3c3ad6f962c683f985e3ecb0a6fd5d073aa5"
+    },
+    "red-fixture/client.mjs": {
+      "bytes": 7398,
+      "sha256": "6e66a930c351c6e714b38a3980d425549bf589da281183840ebe7ee0cacd3652"
+    },
+    "red-fixture/host.mjs": {
+      "bytes": 3267,
+      "sha256": "6ffe786c9ce1573566814fc6327acc0553485a39900db7b9889841582e367ea1"
+    }
+  }
+}
