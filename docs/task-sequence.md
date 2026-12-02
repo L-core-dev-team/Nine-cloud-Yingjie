@@ -1,5 +1,9 @@
 # 映界实施任务序列
 
+## 2026-12-01 · TRANSCENDENCE R01
+
+已在 P05 候选基线 `d7891dc` 复现并修复客户端 `/game` 响应乱序导致的视图回退，八项定向回归与独立复核通过，状态为待集成。见[本轮证据与接续](reports/TRANSCENDENCE-R01-refresh-order.md)。本记录不改变历史研究的 PASS / PARTIAL / FAIL，也不代表已经合入 main 或完成浏览器验收。
+
 ## 2026-11-26 · P05_VISUAL_ROUTE_REPAIR_PASS
 
 变序、清障冲突拒图、多位数历史及原个人档同档升级已验收。 [修整报告](reports/YJ-P05-VISUAL-REPAIR-01-report.md)

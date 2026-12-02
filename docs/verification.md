@@ -1,5 +1,9 @@
 # 映界验证记录
 
+## 2026-12-01 · TRANSCENDENCE R01
+
+真实 `player.js` 在可控网络与 DOM 模拟中，最终八项回归在原基线有四项失败，修复后八项通过。独立复核指出并补测第一版遗漏的权威修订倒退，复核后通过。既有 contracts 10 项、P05 结构与回放、中继、时机与场景候选回放结果见[独立回执](reports/TRANSCENDENCE-R01-refresh-order.md)。H3B2S 既有语义 FAIL 已复现并保留。本轮新增模型、图像和原生游玩行动均为 0；未执行真实浏览器或 PG 验收。
+
 ## 2026-11-26 · P05_VISUAL_ROUTE_REPAIR_PASS
 
 三档实际 2+10+4 个 accepted 回合，16 份正文和规范化回执、18 条 PG 事件相符。首次旧宿主读取失败与正常恢复均有记录。 [修整报告](reports/YJ-P05-VISUAL-REPAIR-01-report.md)

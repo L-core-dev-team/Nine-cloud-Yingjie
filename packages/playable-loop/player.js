@@ -1,5 +1,5 @@
 const el=id=>document.getElementById(id);
-let game,selected=null,locked=false;
+let game,selected=null,locked=false,readEpoch=0,appliedEpoch=0;
 const renderer=el("frame")?await import("/visual-player.js"):null;
 async function request(path,data){
  const r=await fetch(path,data===undefined?{}:{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
@@ -22,16 +22,23 @@ function render(){
  }
  el("current").hidden=!past;el("choices").replaceChildren();el("history").replaceChildren();
  if(!past && (game.continuing || game.current.revision<8))for(const c of game.current.actions){const b=button(c.label,async()=>{
-   if(locked)return;locked=true;b.disabled=true;try{const scope=game.scope,r=game.current.revision;
+   if(locked)return;locked=true;appliedEpoch=++readEpoch;b.disabled=true;try{const scope=game.scope,r=game.current.revision;
    const k=scope+"-"+r+"-"+c.id;const key=sessionStorage.getItem(k)??crypto.randomUUID();sessionStorage.setItem(k,key);
    await request("/act",{scope,revision:r,id:c.id,key});el("msg").textContent="";await refresh()}finally{locked=false;b.disabled=false}
  });b.dataset.action=c.id;el("choices").append(b)}
  if(!past && !game.continuing && game.current.revision===8)el("choices").textContent="八回合已完成，可以回看沿途记录。";
  for(const h of game.history){const b=button("R"+h.revision+" "+h.action,async()=>{selected=h.revision;render()});b.dataset.rev=h.revision;b.setAttribute("aria-current",String(rev===h.revision));el("history").append(b)}
 }
-async function refresh(){game=await request("/game");render()}
+async function refresh(){
+ const epoch=++readEpoch,next=await request("/game");
+ // Actions invalidate reads already in flight. Otherwise only an applied newer
+ // read invalidates older responses, so slow polls can still make progress.
+ if(epoch<appliedEpoch || (next.scope===game?.scope && next.current.revision<game.current.revision))return;
+ appliedEpoch=epoch;
+ if(JSON.stringify(next)!==JSON.stringify(game)){game=next;render()}
+}
 el("current").onclick=()=>{selected=null;render()};
 el("logout").onclick=async()=>{try{await request("/logout",{});location.reload()}catch(e){el("msg").textContent=e.message}};
 try{if(location.hash){const ticket=location.hash.slice(1);history.replaceState(null,"","/");await request("/enter",{ticket})}await refresh();
- setInterval(async()=>{if(!locked)try{const next=await request("/game");if(JSON.stringify(next)!==JSON.stringify(game)){game=next;render()}}catch{}},2500);
+ setInterval(async()=>{if(!locked)try{await refresh()}catch{}},2500);
 }catch(e){el("where").textContent="会话未打开";el("msg").textContent=e.message}
