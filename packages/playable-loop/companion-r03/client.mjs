@@ -144,4 +144,4 @@ export function mountCompanion(document, { fetchImpl = fetch, interval = setInte
   return { session, refresh, timer };
 }
 
-if (typeof document !== "undefined") mountCompanion(document);
+if (typeof document !== "undefined" && document.getElementById("companion")) mountCompanion(document);

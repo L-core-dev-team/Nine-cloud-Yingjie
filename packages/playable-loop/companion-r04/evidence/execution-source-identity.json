@@ -1,0 +1,264 @@
+{
+  "localExecutedCommit": "9d58084815454cc27706c539de3cd4806657252e",
+  "remoteCodeCommit": "00ac87298502a94bc376739b57d86bd3df311e72",
+  "identicalTree": "626ecafa6f349e8ffe30e3a1aee8b17c80176c12",
+  "base": "4cd24e013b645a1396972493466111746457a08a",
+  "sources": [
+    {
+      "path": "packages/playable-loop/companion-r03/adapter.mjs",
+      "sha256": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+      "gitBlob": "6f7023d61e2379d38e5ad678add1598adb86d31d"
+    },
+    {
+      "path": "packages/playable-loop/companion-r03/client.mjs",
+      "sha256": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2",
+      "gitBlob": "f492f28d3c0f5dba31dca7d4e562a6c2e606b271"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/browser-journey.mjs",
+      "sha256": "35e1b27930f51e710c22d2f39788866e8bbacf851bef9b6437d31dc653f9216e",
+      "gitBlob": "fb6e60d179d0ac6668b55c7fe7006d64d3108646"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/build.mjs",
+      "sha256": "3b77f3a20ac515f45fd8272b23aadbaba1a008a6da0f80788846e39debf119b0",
+      "gitBlob": "99c2410ac6773047b1c6d9816f538b7793d30130"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/candidate.json",
+      "sha256": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+      "gitBlob": "676afb80e974e1b839df063b650df45daccd0a70"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/client.mjs",
+      "sha256": "91bdaecdad1d56813b3014efcc132651289a94a5abc14a3642bfd3bc7db02f43",
+      "gitBlob": "4a92667479a8c98f7a53e7db3f9390825cd4730d"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/host.mjs",
+      "sha256": "52668b6c3d64f71eaa40f26e240ad560c185744decdcedf49305e4dc31974796",
+      "gitBlob": "1a8b89e8a930293128a8a662e569c1e86d8c5839"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/flock-adversaries.test.mjs",
+      "sha256": "03af853e3bc8d986b2197361352d12a23c340f152da61eb80d01ffce4d4bcbb7",
+      "gitBlob": "4d9c6a963050a08291aabc39c7c9a0f48f97ff1f"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/visual-adversaries-final.test.mjs",
+      "sha256": "5148e7f89fd5e89ad6fa90771b5d63af7d3e9645552c2a8caaa74b08d9ca37e6",
+      "gitBlob": "b70e19ed515f9fc4d8408b5da6fefe733c262673"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/visual-asset-scope-adversary.test.mjs",
+      "sha256": "15fd512cffb51e8b14138eb9f2384cb34d931c1da0651089efb0370028983b7a",
+      "gitBlob": "ba7e0aace91dca228554ee04834042bbf6db0868"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/owned-journey.mjs",
+      "sha256": "26f320ab74725c63fa9c73d3946d59061dfe11623bdedf909e411c7abda88b8d",
+      "gitBlob": "85f1064fb1e99c17539894e62477828b425d159a"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.css",
+      "sha256": "f22d7317045f2087b8dd63baaae06ccd3dd10884a2d694edea11246a9673b429",
+      "gitBlob": "9673be03fe4b57bc1e36ff9e6cff142267d29d44"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.html",
+      "sha256": "f6289469515f7abf3dc370c2df6021a022f76d8a2b250b737a3e2c458f31fb86",
+      "gitBlob": "054721495fc9981e55afeeaa594571d4f1e14d37"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/policy.mjs",
+      "sha256": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b",
+      "gitBlob": "d88cf436481a663abcec98652048a40866db89f5"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/renderer-entry.mjs",
+      "sha256": "f55e49af207ffa7179d5f942cd39814add96680845b764ea15197f8bdc7f7e27",
+      "gitBlob": "9ccab1150048265f55fb3450f2397b5ee65c3682"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/build.test.mjs",
+      "sha256": "940f64afcfca2a468b0571bf9ba2c77f1ead441dd71c20c962fb981aeb3452e9",
+      "gitBlob": "1e78e8eba5cd2c191d20c5e4c43c1d065c88a81b"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/client.test.mjs",
+      "sha256": "89036e6dd02fe0564a6c541f933846e4c3cc8efb463e01beae477a8773a58088",
+      "gitBlob": "bc1ede327f88f3cbc4890f1e250c07527aeef2b3"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/controller.test.mjs",
+      "sha256": "878bbd11d25920c41a68c52a26bdad7fa5127f74d595132c024529b92eaac63b",
+      "gitBlob": "f8f256ad851abe9c7959a7b05a316b50c2b07655"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/fixtures.mjs",
+      "sha256": "08e3b6c2d443c05775728f68271e7d2b3bf3652d63ea7b5b68bf83cdb87b1371",
+      "gitBlob": "c7042a792f9bd686f81cf8be76bcfbc8e2d50fb6"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/host.test.mjs",
+      "sha256": "91f1ab01bab80113b04300d559887ceaa33be32805ccbbf7c70753226ac59222",
+      "gitBlob": "8f98c8d04871c1501a85ffee764c43472307b389"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/overlay.test.mjs",
+      "sha256": "0e3f0a4f6c2b3a9e68360339439e55544e9ab75a7d73066a7ed4053a0b028034",
+      "gitBlob": "c730097622fd4f69412366e10fb5665619e7f1d2"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/policy.test.mjs",
+      "sha256": "d2ed27b3732982773fea52c0cb5b41acc904c2294d9d453728586a1ed965a801",
+      "gitBlob": "a2eb5c3d2512a8bf85bfba4b5ee2bd82a915a176"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/visual-controller.mjs",
+      "sha256": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+      "gitBlob": "18f3d54908e054db8ee34c5151b4706bab9f510f"
+    }
+  ],
+  "crossReviewComparison": [
+    {
+      "path": "packages/playable-loop/companion-r03/adapter.mjs",
+      "reviewedSha256": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+      "executedSha256": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r03/client.mjs",
+      "reviewedSha256": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2",
+      "executedSha256": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/browser-journey.mjs",
+      "reviewedSha256": "0848dcd9df0726e7dd58ce8e569edf73237e156b1c93208191eedca29e88dac9",
+      "executedSha256": "35e1b27930f51e710c22d2f39788866e8bbacf851bef9b6437d31dc653f9216e",
+      "equal": false
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/build.mjs",
+      "reviewedSha256": "3b77f3a20ac515f45fd8272b23aadbaba1a008a6da0f80788846e39debf119b0",
+      "executedSha256": "3b77f3a20ac515f45fd8272b23aadbaba1a008a6da0f80788846e39debf119b0",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/candidate.json",
+      "reviewedSha256": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+      "executedSha256": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/client.mjs",
+      "reviewedSha256": "91bdaecdad1d56813b3014efcc132651289a94a5abc14a3642bfd3bc7db02f43",
+      "executedSha256": "91bdaecdad1d56813b3014efcc132651289a94a5abc14a3642bfd3bc7db02f43",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/host.mjs",
+      "reviewedSha256": "52668b6c3d64f71eaa40f26e240ad560c185744decdcedf49305e4dc31974796",
+      "executedSha256": "52668b6c3d64f71eaa40f26e240ad560c185744decdcedf49305e4dc31974796",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/flock-adversaries.test.mjs",
+      "reviewedSha256": "03af853e3bc8d986b2197361352d12a23c340f152da61eb80d01ffce4d4bcbb7",
+      "executedSha256": "03af853e3bc8d986b2197361352d12a23c340f152da61eb80d01ffce4d4bcbb7",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/visual-adversaries-final.test.mjs",
+      "reviewedSha256": "5148e7f89fd5e89ad6fa90771b5d63af7d3e9645552c2a8caaa74b08d9ca37e6",
+      "executedSha256": "5148e7f89fd5e89ad6fa90771b5d63af7d3e9645552c2a8caaa74b08d9ca37e6",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/visual-asset-scope-adversary.test.mjs",
+      "reviewedSha256": "15fd512cffb51e8b14138eb9f2384cb34d931c1da0651089efb0370028983b7a",
+      "executedSha256": "15fd512cffb51e8b14138eb9f2384cb34d931c1da0651089efb0370028983b7a",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/owned-journey.mjs",
+      "reviewedSha256": "8074852436088d01994642cb7579de4bde34abdc9a9306385d57a7a1d58d4b3e",
+      "executedSha256": "26f320ab74725c63fa9c73d3946d59061dfe11623bdedf909e411c7abda88b8d",
+      "equal": false
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.css",
+      "reviewedSha256": "f22d7317045f2087b8dd63baaae06ccd3dd10884a2d694edea11246a9673b429",
+      "executedSha256": "f22d7317045f2087b8dd63baaae06ccd3dd10884a2d694edea11246a9673b429",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.html",
+      "reviewedSha256": "f6289469515f7abf3dc370c2df6021a022f76d8a2b250b737a3e2c458f31fb86",
+      "executedSha256": "f6289469515f7abf3dc370c2df6021a022f76d8a2b250b737a3e2c458f31fb86",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/policy.mjs",
+      "reviewedSha256": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b",
+      "executedSha256": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/renderer-entry.mjs",
+      "reviewedSha256": "f55e49af207ffa7179d5f942cd39814add96680845b764ea15197f8bdc7f7e27",
+      "executedSha256": "f55e49af207ffa7179d5f942cd39814add96680845b764ea15197f8bdc7f7e27",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/build.test.mjs",
+      "reviewedSha256": "940f64afcfca2a468b0571bf9ba2c77f1ead441dd71c20c962fb981aeb3452e9",
+      "executedSha256": "940f64afcfca2a468b0571bf9ba2c77f1ead441dd71c20c962fb981aeb3452e9",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/client.test.mjs",
+      "reviewedSha256": "89036e6dd02fe0564a6c541f933846e4c3cc8efb463e01beae477a8773a58088",
+      "executedSha256": "89036e6dd02fe0564a6c541f933846e4c3cc8efb463e01beae477a8773a58088",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/controller.test.mjs",
+      "reviewedSha256": "878bbd11d25920c41a68c52a26bdad7fa5127f74d595132c024529b92eaac63b",
+      "executedSha256": "878bbd11d25920c41a68c52a26bdad7fa5127f74d595132c024529b92eaac63b",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/fixtures.mjs",
+      "reviewedSha256": "08e3b6c2d443c05775728f68271e7d2b3bf3652d63ea7b5b68bf83cdb87b1371",
+      "executedSha256": "08e3b6c2d443c05775728f68271e7d2b3bf3652d63ea7b5b68bf83cdb87b1371",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/host.test.mjs",
+      "reviewedSha256": "91f1ab01bab80113b04300d559887ceaa33be32805ccbbf7c70753226ac59222",
+      "executedSha256": "91f1ab01bab80113b04300d559887ceaa33be32805ccbbf7c70753226ac59222",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/overlay.test.mjs",
+      "reviewedSha256": "0e3f0a4f6c2b3a9e68360339439e55544e9ab75a7d73066a7ed4053a0b028034",
+      "executedSha256": "0e3f0a4f6c2b3a9e68360339439e55544e9ab75a7d73066a7ed4053a0b028034",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/policy.test.mjs",
+      "reviewedSha256": "d2ed27b3732982773fea52c0cb5b41acc904c2294d9d453728586a1ed965a801",
+      "executedSha256": "d2ed27b3732982773fea52c0cb5b41acc904c2294d9d453728586a1ed965a801",
+      "equal": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/visual-controller.mjs",
+      "reviewedSha256": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+      "executedSha256": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+      "equal": true
+    }
+  ],
+  "crossReviewDelta": "Two harness files changed: browser-journey.mjs bounds denial verification and saves partial progress; owned-journey.mjs outer watchdog changed from 300000 to 360000 ms at de255. All product source hashes are unchanged."
+}

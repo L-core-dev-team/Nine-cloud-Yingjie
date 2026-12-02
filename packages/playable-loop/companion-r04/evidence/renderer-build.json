@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "candidate": "transcendence-r04-public-visual",
+  "upstream": {
+    "head": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceDigest": "sha256:5957ae536048e50997108d52b4407dc1d1a87bfcfb6188c48fb4d92c70b14a12",
+    "mediaManifestSha256": "9a69eeef92c896addf675ca759f39a8a7c51a11a809ef67b6ae2a74a4ec0a14b",
+    "candidate": "transcendence-r04-public-visual"
+  },
+  "tool": {
+    "viteEntry": "node_modules/.pnpm/vite@8.3.3_@types+node@26.6.3_esbuild@0.28.2_tsx@4.23.15/node_modules/vite/dist/node/index.js",
+    "node": "v24.22.3",
+    "viteVersion": "8.3.3"
+  },
+  "files": [
+    {
+      "path": "renderer-DVXA8jEf.mjs",
+      "bytes": 1030,
+      "sha256": "aa2fb16972f0a8c64b76391bcdd8b4d9057c39c1225175f37a2fad728cfe0954"
+    },
+    {
+      "path": "renderer-gpu-DIHpmp0_.mjs",
+      "bytes": 2579858,
+      "sha256": "dc1967b87f58f9189230175c2ed2ba9d0791b1c550ed8b30d469f33bd989667a"
+    },
+    {
+      "path": "renderer.mjs",
+      "bytes": 87,
+      "sha256": "56e36a35574f5e4d51875a4c9034da30184afe7467eccd9e8a5cbd2cd43d1ed3"
+    }
+  ]
+}

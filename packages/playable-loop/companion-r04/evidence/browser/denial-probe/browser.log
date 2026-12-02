@@ -1,0 +1,9 @@
+PROBE drawn
+PROBE filled
+PROBE clicked
+PROBE response 404
+PROBE finished FINISHED_TIMEOUT
+PROBE state {"revision":null,"text":"","anchors":[],"history":[],"visual":{"status":"text","tier":"T0","reason":"NO_CAPTURE","visible":false,"canvases":0,"width":0,"height":0,"layers":[]}}
+PROBE raf PASS
+PASS Actual denial clears picture and text
+{"status":"PASS","checks":1,"turns":2,"screenshots":1,"phase":"launch","externalModel":"NOT_RUN","generatedImage":"NOT_RUN"}

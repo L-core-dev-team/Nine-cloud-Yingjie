@@ -1,0 +1,47 @@
+{
+  "mainHead": "0ded62676b12ecc5fce857f0ec4f066be9cf5c8b",
+  "mainTree": "59d6aba3d5c414625be795ba2d699603673ec0ef",
+  "sourceDiffFromRuntime79dedee": "",
+  "files": [
+    {
+      "path": "apps/web/src/tianguang/director.ts",
+      "sha256": "e7c1d3a6d8b9e18a1d22166746a579446ec3287139b8d0fb505d052c58a3cd25"
+    },
+    {
+      "path": "apps/web/src/tianguang/renderer.ts",
+      "sha256": "061ebfa251c7ff1cfe0997dfb5bc74a3f6826733db1784917ec2b00a035a679f"
+    },
+    {
+      "path": "apps/web/src/tianguang/renderer-gpu.ts",
+      "sha256": "e8479a12d5dee75feac309e56a8706c331dd6a8efdeda51cff6d3c60627d40c9"
+    },
+    {
+      "path": "apps/web/src/tianguang/TianguangScene.tsx",
+      "sha256": "b35be5e00303955a7a14a831f495e4bcb3de984c0e73d1354750003b9b845829"
+    },
+    {
+      "path": "packages/scene/src/index.ts",
+      "sha256": "21384bdfe9ac59f957e7bc37628b2bc35f02bf1185bbfda5859eb187a615658d"
+    },
+    {
+      "path": "apps/api/src/services/player-world-view.ts",
+      "sha256": "835b21414c35842ef9c4094a298a10da16840fa6e3206ab297223b222fdf4b14"
+    },
+    {
+      "path": "art/tianguang/render.py",
+      "sha256": "3069740fe7efafcc2695c00575d04175f3bff3823a8884fdce0e132f30c86652"
+    },
+    {
+      "path": "art/tianguang/manifest.json",
+      "sha256": "9a69eeef92c896addf675ca759f39a8a7c51a11a809ef67b6ae2a74a4ec0a14b"
+    }
+  ],
+  "probeCommand": [
+    "node",
+    "--input-type=module",
+    "-"
+  ],
+  "probeCwd": "Nine-cloud-r03",
+  "probeExit": 0,
+  "kind": "read-only boundary probe, synthetic input, not upstream API or renderer/browser execution"
+}

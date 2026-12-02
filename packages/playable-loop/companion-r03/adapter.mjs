@@ -73,7 +73,8 @@ function readStory(body, saveId, revision, rules) {
 }
 
 /** Presentation adapter only: all facts and scene bindings come from authenticated /view. */
-export function createReader({ readView, execution, fetchImpl = fetch, sessionKey = randomBytes(32) }) {
+export function createReader({ readView, execution, fetchImpl = fetch, sessionKey = randomBytes(32),
+  validatePublicView = () => {} }) {
   checkLocalSettings();
   const readJson = async (path, cookie) => {
     const response = await fetchImpl(candidate.upstreamOrigin + path, {
@@ -101,6 +102,7 @@ export function createReader({ readView, execution, fetchImpl = fetch, sessionKe
       canonArtifactHash: candidate.canonArtifactHash };
     requireValue(object(body) && body.schemaVersion === 1 && Number.isSafeInteger(body.revision) && body.revision >= 0 &&
       object(body.place) && typeof body.place.id === "string");
+    validatePublicView(body);
     const view = readView(body, body.revision, "root", body.place.id, expected);
     requireValue(view !== null);
     const story = readStory(await readJson("/api/games/" + saveId + "/story?before=" + body.revision, cookie),

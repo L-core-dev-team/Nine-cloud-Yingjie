@@ -1,0 +1,5 @@
+import {platePath} from './apps/web/src/tianguang/renderer.ts';
+import {readView} from './apps/web/src/tianguang/director.ts';
+const expected={saveId:'game-a',ruleVersion:'r',canonVersion:'c',canonArtifactHash:'sha256:a'};
+const body={...expected,revision:1,branchId:'root',place:{id:'loc_luhuadu',label:'芦花渡'},knownFacts:[],currentFacts:[],presentNpcs:[],obstacleCleared:false,sceneSpec:{schemaVersion:0,stand:{...expected,revision:1,branchId:'root',placeId:'loc_luhuadu',gameMinute:300},time:{clock:'05:00'},light:{sun:{altitudeDeg:1,azimuthDeg:60}},fallback:{altText:'芦花渡'},anchors:[],visibleObjects:[],cameraFamilies:[{id:'wide'}]}};
+console.log(JSON.stringify({kind:'synthetic-boundary-probe-not-real-api-reply',unknownPlate:platePath({placeId:'loc_luhuadu',camera:'wide'}),falsePlate:platePath({placeId:'loc_luhuadu',camera:'wide',cleared:false}),missingClearanceAccepted:!!readView(body,1,'root','loc_luhuadu',expected),mismatchedClearanceAccepted:!!readView({...body,sceneSpec:{...body.sceneSpec,clearance:true}},1,'root','loc_luhuadu',expected)},null,2));

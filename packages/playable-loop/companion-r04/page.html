@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>映界 · 此时所见</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/visual.css"></head>
+<body>
+<main id="visual-companion">
+  <header><span class="eyebrow">九霄 · 映界</span><h1 id="title">映界 · 此时所见</h1>
+    <p>在九霄行动，在这里看见与回望。此轮呈现望气台的渡槽近景。</p>
+    <a href="http://127.0.0.1:15175/" target="_blank" rel="noopener noreferrer">打开九霄行动界面 ↗</a>
+  </header>
+  <section class="connection" aria-label="连接存档"><label for="save-id">存档 ID</label>
+    <input id="save-id" autocomplete="off" spellcheck="false" placeholder="game-…">
+    <button id="connect" type="button">连接</button><button id="refresh" type="button">刷新</button>
+    <p id="msg" role="status"></p>
+  </section>
+  <section class="scene-sheet" aria-label="所选时点的画面">
+    <div class="scene-heading"><span id="where"></span><span id="clock"></span>
+      <button id="toggle" type="button" aria-pressed="true">关闭画面</button></div>
+    <div class="visual-window"><div id="visual-stage" data-status="text" data-tier="T0"></div></div>
+    <p id="visual-note" role="status">此时点没有足够的可见依据，保留文字。</p>
+    <p id="clearance"></p><ul id="anchors" aria-label="公开事实锚点"></ul>
+  </section>
+  <section class="prose-sheet" aria-label="回合正文"><p id="text"></p></section>
+  <nav aria-label="历史回看"><h2>回望</h2><div id="history"></div><button id="current" type="button" hidden>返回当前</button></nav>
+  <details><summary>候选与来源记录</summary><p>隔离研究候选。使用九霄既有画面素材与渲染器；未调用生图服务。</p><pre id="diag"></pre></details>
+</main><script type="module" src="/companion-r04/client.mjs"></script>
+</body></html>

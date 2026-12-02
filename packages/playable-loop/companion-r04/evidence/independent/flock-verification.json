@@ -1,0 +1,67 @@
+{
+  "agent": "/root/r04_independent",
+  "role": "nonimplementing-adversary",
+  "recordedAt": "2026-12-02T15:55:49.507597+00:00",
+  "level": "COMPONENT_ONLY",
+  "test": {
+    "path": "flock-adversaries.test.mjs",
+    "sha256": "03af853e3bc8d986b2197361352d12a23c340f152da61eb80d01ffce4d4bcbb7"
+  },
+  "frozenPreFlock": {
+    "policy.mjs": "ae100a6781c131b0bf8b176873113071933208ebb8c59a78d9c7be59e9e977b1",
+    "visual-controller.mjs": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+    "candidate.json": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986"
+  },
+  "runs": [
+    {
+      "log": "flock-red.log",
+      "pass": 1,
+      "fail": 1,
+      "skip": 0,
+      "policy": "pre-flock-candidate"
+    },
+    {
+      "log": "flock-green.log",
+      "pass": 2,
+      "fail": 0,
+      "skip": 0,
+      "sameTestBytesAsRed": true
+    },
+    {
+      "log": "visual-adversaries-with-flock.log",
+      "pass": 11,
+      "fail": 0,
+      "skip": 0,
+      "tests": [
+        "visual-adversaries-final.test.mjs",
+        "visual-asset-scope-adversary.test.mjs",
+        "flock-adversaries.test.mjs"
+      ]
+    },
+    {
+      "log": "visual-adversaries-with-flock-confirm.log",
+      "pass": 11,
+      "fail": 0,
+      "skip": 0,
+      "inputsStable": true,
+      "additionalCoverage": false
+    }
+  ],
+  "finalCodeSources": {
+    "packages/playable-loop/companion-r04/policy.mjs": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b",
+    "packages/playable-loop/companion-r04/visual-controller.mjs": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+    "packages/playable-loop/companion-r04/candidate.json": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+    "packages/playable-loop/companion-r03/adapter.mjs": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+    "packages/playable-loop/companion-r03/client.mjs": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2"
+  },
+  "scopeCaveat": "Cleared ground omits old blocked-coordinate flock; this does NOT establish bird absence. Complete post-clearance bird position continuity remains unfinished.",
+  "f2Boundary": "Actual controller with synthetic authorized presentation plan and image.decode timing barrier; policy choice is separately checked in F1.",
+  "notRun": [
+    "actual browser",
+    "WebGL GPU",
+    "native PG/game UI",
+    "external model",
+    "image generation",
+    "production"
+  ]
+}

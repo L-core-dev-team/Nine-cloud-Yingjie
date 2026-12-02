@@ -1,0 +1,14 @@
+2026-12-02 10:57:05.443 EST [55] LOG:  starting PostgreSQL 17.12 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit
+2026-12-02 10:57:05.443 EST [55] LOG:  listening on IPv4 address "127.0.0.1", port 38281
+2026-12-02 10:57:05.445 EST [58] LOG:  database system was shut down at 2026-12-02 10:57:05 EST
+2026-12-02 10:57:05.447 EST [55] LOG:  database system is ready to accept connections
+2026-12-02 11:02:05.548 EST [56] LOG:  checkpoint starting: time
+2026-12-02 11:03:12.233 EST [55] LOG:  received fast shutdown request
+2026-12-02 11:03:12.233 EST [55] LOG:  aborting any active transactions
+2026-12-02 11:03:12.233 EST [309] FATAL:  terminating connection due to administrator command
+2026-12-02 11:03:12.236 EST [55] LOG:  background worker "logical replication launcher" (PID 61) exited with exit code 1
+2026-12-02 11:03:12.244 EST [56] LOG:  checkpoint complete: wrote 1138 buffers (6.9%); 0 WAL file(s) added, 0 removed, 0 recycled; write=66.692 s, sync=0.004 s, total=66.696 s; sync files=509, longest=0.003 s, average=0.001 s; distance=6054 kB, estimate=6054 kB; lsn=0/1AF5C48, redo lsn=0/1AF1B18
+2026-12-02 11:03:12.244 EST [56] LOG:  shutting down
+2026-12-02 11:03:12.244 EST [56] LOG:  checkpoint starting: shutdown immediate
+2026-12-02 11:03:12.244 EST [56] LOG:  checkpoint complete: wrote 1 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=1, longest=0.001 s, average=0.001 s; distance=16 kB, estimate=5450 kB; lsn=0/1AF5CC0, redo lsn=0/1AF5CC0
+2026-12-02 11:03:12.248 EST [55] LOG:  database system is shut down

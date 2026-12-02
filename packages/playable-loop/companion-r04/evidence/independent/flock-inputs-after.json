@@ -1,0 +1,10 @@
+{
+  "sources": {
+    "packages/playable-loop/companion-r04/policy.mjs": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b",
+    "packages/playable-loop/companion-r04/visual-controller.mjs": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+    "packages/playable-loop/companion-r04/candidate.json": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+    "packages/playable-loop/companion-r03/adapter.mjs": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+    "packages/playable-loop/companion-r03/client.mjs": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2"
+  },
+  "inputsStable": true
+}

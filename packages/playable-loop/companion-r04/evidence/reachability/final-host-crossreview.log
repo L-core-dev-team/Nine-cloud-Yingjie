@@ -1,0 +1,12 @@
+✔ actual local HTTP serves only 25 hashed reviewed assets and the checked renderer build (48.325806ms)
+✔ actual host rejects foreign origins, writes, and forwarding paths without invoking reader (22.99554ms)
+✔ changed renderer bytes and wrong build source binding are rejected before HTTP startup (14.743395ms)
+✔ an actual changed selected image is rejected against the pinned upstream media manifest (8.172889ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 278.1927

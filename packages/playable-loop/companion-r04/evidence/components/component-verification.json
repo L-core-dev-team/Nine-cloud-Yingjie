@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "recordedAt": "2026-12-02T15:55:26.237Z",
+  "implementationRole": "r04_visual_path implementer; not independent acceptance",
+  "sourceBase": "4cd24e013b645a1396972493466111746457a08a",
+  "upstream": {
+    "head": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c"
+  },
+  "results": {
+    "newR04": 25,
+    "retainedR03": 31,
+    "total": 56,
+    "pass": 56,
+    "fail": 0,
+    "skip": 0,
+    "independentR04": "separate agent; not counted here"
+  },
+  "command": "R03_UPSTREAM_CHECKOUT=/absolute/Nine-cloud-r03-pinned R04_RENDERER_BUILD=/absolute/r04-visual-build node --test packages/playable-loop/companion-r04/test/*.test.mjs packages/playable-loop/companion-r03/test/*.test.mjs packages/playable-loop/companion-r03/independent.test.mjs",
+  "scope": "actual pinned sceneSpec/readView and existing session, synthetic public view inputs, actual local HTTP/static-media hash validation, controlled DOM/GPU lifecycle doubles; not browser/PG execution",
+  "intermediate": [
+    {
+      "name": "foreign Host fixture",
+      "before": {
+        "pass": 3,
+        "fail": 1
+      },
+      "reason": "Node fetch normalizes custom Host; initial assertion did not send the intended wire input",
+      "fix": "node:http request sends actual foreign Host, product unchanged",
+      "evidence": "host-fixture-failure.log"
+    },
+    {
+      "name": "flock overlay omission",
+      "before": {
+        "pass": 2,
+        "fail": 1
+      },
+      "after": {
+        "pass": 3,
+        "fail": 0
+      },
+      "script": "packages/playable-loop/companion-r04/test/overlay.test.mjs",
+      "scriptSha256": "0e3f0a4f6c2b3a9e68360339439e55544e9ab75a7d73066a7ed4053a0b028034",
+      "evidence": [
+        "overlay-red.log",
+        "overlay-green.log"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "packages/playable-loop/companion-r03/adapter.mjs",
+      "bytes": 6893,
+      "sha256": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d"
+    },
+    {
+      "path": "packages/playable-loop/companion-r03/client.mjs",
+      "bytes": 8821,
+      "sha256": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/build.mjs",
+      "bytes": 3889,
+      "sha256": "3b77f3a20ac515f45fd8272b23aadbaba1a008a6da0f80788846e39debf119b0"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/candidate.json",
+      "bytes": 1889,
+      "sha256": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/client.mjs",
+      "bytes": 6856,
+      "sha256": "91bdaecdad1d56813b3014efcc132651289a94a5abc14a3642bfd3bc7db02f43"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/host.mjs",
+      "bytes": 6330,
+      "sha256": "52668b6c3d64f71eaa40f26e240ad560c185744decdcedf49305e4dc31974796"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.css",
+      "bytes": 2509,
+      "sha256": "f22d7317045f2087b8dd63baaae06ccd3dd10884a2d694edea11246a9673b429"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.html",
+      "bytes": 1969,
+      "sha256": "f6289469515f7abf3dc370c2df6021a022f76d8a2b250b737a3e2c458f31fb86"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/policy.mjs",
+      "bytes": 4687,
+      "sha256": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/renderer-entry.mjs",
+      "bytes": 153,
+      "sha256": "f55e49af207ffa7179d5f942cd39814add96680845b764ea15197f8bdc7f7e27"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/build.test.mjs",
+      "bytes": 1851,
+      "sha256": "940f64afcfca2a468b0571bf9ba2c77f1ead441dd71c20c962fb981aeb3452e9"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/client.test.mjs",
+      "bytes": 3988,
+      "sha256": "89036e6dd02fe0564a6c541f933846e4c3cc8efb463e01beae477a8773a58088"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/controller.test.mjs",
+      "bytes": 3866,
+      "sha256": "878bbd11d25920c41a68c52a26bdad7fa5127f74d595132c024529b92eaac63b"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/fixtures.mjs",
+      "bytes": 3313,
+      "sha256": "08e3b6c2d443c05775728f68271e7d2b3bf3652d63ea7b5b68bf83cdb87b1371"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/host.test.mjs",
+      "bytes": 5392,
+      "sha256": "91f1ab01bab80113b04300d559887ceaa33be32805ccbbf7c70753226ac59222"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/overlay.test.mjs",
+      "bytes": 3171,
+      "sha256": "0e3f0a4f6c2b3a9e68360339439e55544e9ab75a7d73066a7ed4053a0b028034"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/policy.test.mjs",
+      "bytes": 4811,
+      "sha256": "d2ed27b3732982773fea52c0cb5b41acc904c2294d9d453728586a1ed965a801"
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/visual-controller.mjs",
+      "bytes": 2927,
+      "sha256": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "build-before-output-path-fix.mjs",
+      "bytes": 3506,
+      "sha256": "e0ca795b5b46ab4ac218f3c42d84521a6addc4975f642ca02ba05846c7167931"
+    },
+    {
+      "path": "components-after-build-fix.log",
+      "bytes": 5575,
+      "sha256": "256d38d8f884dc20c4e101173742c23fea0d7fed7ff7f45f6893e717b6020b30"
+    },
+    {
+      "path": "components-after-flock.log",
+      "bytes": 5890,
+      "sha256": "eeb2ed81968d9f941f202b970a71ad4ce8e73a30cf6f5d3318a1e60677e19602"
+    },
+    {
+      "path": "components-final.log",
+      "bytes": 5894,
+      "sha256": "6afea4e0e996727ec0607baf14f6b5c49102bf3776321ec5e8dc973ea28c3608"
+    },
+    {
+      "path": "components-first-green.log",
+      "bytes": 5372,
+      "sha256": "01cd38d0d56ee8a89855965bb2a6ed90403b5213d2ac9f11c2c094e5a332acfb"
+    },
+    {
+      "path": "host-before-flock.mjs",
+      "bytes": 6279,
+      "sha256": "1371df3e52c3aeb991795b9acc739109b6c99e99bdd668ce4ad5089bdd5947f4"
+    },
+    {
+      "path": "host-before-request-fix.test.mjs",
+      "bytes": 5067,
+      "sha256": "a548f337d7a0736d10e3b0f060730b76ea3f5d790b94b41632ddbffbb5e5fce3"
+    },
+    {
+      "path": "host-fixture-failure.log",
+      "bytes": 1362,
+      "sha256": "779f894504a4bc6062ffdd1498ccd1bd5d88040c5d95493876690042e4f11730"
+    },
+    {
+      "path": "overlay-green.log",
+      "bytes": 436,
+      "sha256": "8b96b0504b033eb36b962e81408833d4f13da219471d24078824aee70df34f91"
+    },
+    {
+      "path": "overlay-red.log",
+      "bytes": 1604,
+      "sha256": "e58d589f76e4a9d1c9e200689b947968777b6288dbecd211c06e7b3da2c1e24e"
+    },
+    {
+      "path": "page-before-header-fix.css",
+      "bytes": 2474,
+      "sha256": "b25f5558110cfb373da15a9a7ab395f50912a30fb12a7fa888c89a095b5aeafa"
+    },
+    {
+      "path": "policy-before-flock.mjs",
+      "bytes": 4454,
+      "sha256": "ae100a6781c131b0bf8b176873113071933208ebb8c59a78d9c7be59e9e977b1"
+    }
+  ],
+  "limitations": [
+    "one place and detail camera only",
+    "clear state depicts terrain; bird positions after clearance not represented and explicitly labeled",
+    "no image generation or production approval",
+    "renderer binaries/dependencies are measured builds, not universal supply-chain attestation",
+    "component scope switching is not real cross-account browser coverage"
+  ]
+}

@@ -1,0 +1,115 @@
+✔ I1 earlier-issued request may read a newer authority revision after the later request completes (25.944972ms)
+✔ I2 earlier-issued same-revision response can enrich null prose after publication without a new turn (3.552873ms)
+✔ I3 relaxing issue-order for one scope must not revive an invalidated session or another save (11.296148ms)
+✔ I4 current progress keeps captured history distinct from archive-only text and immutable original prose (28.931629ms)
+✔ I5 actual loopback proxy binds both reads to one captured cookie and rejects mixed public scopes before delivery (91.78878ms)
+✔ accepts actual authority save IDs and confines forwarding to two read-only endpoints (12.11087ms)
+✔ rejects non-loopback settings and does not accept a second endpoint configuration (0.748624ms)
+✔ rejects missing or duplicate sessions before any upstream request (5.414409ms)
+✔ same place and revision from another save or scope cannot pass the upstream reader (6.254299ms)
+✔ preserves historical facts while displaying only current authorized anchors (4.878929ms)
+✔ rejects old, future, cross-save or ambiguous archive bindings without publishing a partial view (11.495723ms)
+✔ authorization failure after a successful view prevents all delivery (1.304505ms)
+✔ scope is stable for the same session and changes across authenticated sessions (5.037243ms)
+✔ late responses and later-issued lower revisions cannot overwrite a current view (6.778281ms)
+✔ slow responses still make progress when a newer request has not completed (0.636199ms)
+✔ same-revision prose arrival updates its own record without discarding its scene (1.004372ms)
+✔ conflicting text or receipt identity cannot rewrite an already captured narrative (1.408028ms)
+✔ explicit historical selection survives current advancement and retired facts remain historical (6.206128ms)
+✔ archive-only old prose never acquires a scene reconstructed from the current view (0.891996ms)
+✔ switching saves at the same revision clears history, selection and outstanding responses (0.890063ms)
+✔ new authenticated scope can begin at a lower revision; a retired scope cannot return (1.491801ms)
+✔ a fresh read failure hides all views; an older failure cannot erase a newer successful read (0.656939ms)
+✔ a read failure invalidates every request already in flight, including later-issued tickets (4.200598ms)
+✔ an older same-revision reply can fill prose without replacing the newer scene presentation (0.56202ms)
+✔ the actual DOM consumer applies the order guard, preserves explicit history and clears denied content (40.728426ms)
+✔ a successful connection updates the reload URL and an old response cannot restore the old save (2.928602ms)
+✔ invalid input and denied connections do not replace the last successful save URL (1.918761ms)
+✔ historical clearance wording names the snapshot time while current wording stays current (1.760798ms)
+✔ loopback host serves the candidate page and allows only its fixed read locator (61.249284ms)
+✔ rejects foreign Host/Origin and cross-site reads before invoking upstream code (23.308783ms)
+✔ denied and unexpected upstream errors expose no upstream bodies or headers (11.308997ms)
+✔ F1 the current public rockslide clue authorizes the existing blocked-coordinate flock; history retains it, unknown and cleared ground do not reuse it (59.233696ms)
+✔ F2 a delayed flock decode cannot attach after auth-scope replacement or after selecting cleared ground (9.386339ms)
+✔ V1 a genuine captured past stays drawable after clearance, but cannot be silently promoted to current (12.125952ms)
+✔ V2 unknown, remembered-only and current blockage are different public states; positive and negative knowledge both remain usable (2.782916ms)
+✔ V3 an authorized picture belongs to its exact save, rule, Canon, artifact, tree, revision and opaque session (1.443119ms)
+✔ V4 malformed clearance cannot exploit the upstream readView schema gap through the actual adapter (16.689777ms)
+✔ V5 older-ticket same-revision prose enrichment preserves the already selected picture and renderer (2.150122ms)
+✔ V6 a delayed old renderer cannot paint over a newer clearance or an explicitly selected historical capture (1.078621ms)
+✔ V7 late image loading cannot revive an invalidated auth scope even when the new scope uses the exact same plate (1.635083ms)
+✔ V8 an unknown or failed new selection immediately removes the old current image while text remains independently available (0.793061ms)
+✔ I9 a visible rock pile in the authentic ferry-wide plate is not authorized by ferry-only knowledge (12.179932ms)
+✔ build output rejects actual in-tree dot-prefix and symlink-parent paths before any write (3.01621ms)
+✖ production configuration and existing output directory refuse a visual build (155.918245ms)
+✔ actual R04 client makes unknown text-only, advances known image, preserves history and clears denial (27.853704ms)
+✔ same-revision original prose completion leaves the current GPU instance and plate intact (2.277621ms)
+✔ invalid selection hides immediately without changing last authorized reload target (1.322962ms)
+✔ visual off switch disposes the renderer while history and prose stay usable (1.527414ms)
+✔ late mount cannot reappear after a same-plate cross-scope switch (5.606392ms)
+✔ same-revision prose completion does not restart or replace an unchanged image (2.118656ms)
+✔ switching current/history clears old pixels and a late current cannot replace selected history (5.430162ms)
+✔ authorization failure and disposed window invalidate all pending render work (1.713378ms)
+✔ real renderer tier downgrade hides the already displayed surface (0.541158ms)
+✔ renderer failure leaves no visible stale surface or rejected promise (23.056811ms)
+file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r04/packages/playable-loop/companion-r04/test/host.test.mjs:14
+if (!build) throw Error("R04_RENDERER_BUILD must identify the actually built upstream renderer");
+                  ^
+
+Error: R04_RENDERER_BUILD must identify the actually built upstream renderer
+    at file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r04/packages/playable-loop/companion-r04/test/host.test.mjs:14:19
+
+Node.js v24.22.3
+✖ packages/playable-loop/companion-r04/test/host.test.mjs (228.218732ms)
+✔ the current rockslide observation authorizes its exact flock overlay, but clear and unknown do not (5.496149ms)
+✔ the scene remains hidden until both real renderer and separately decoded layer are ready (3.935987ms)
+✔ late flock decode cannot publish into a different scope using the identical plate (2.837557ms)
+✔ unknown is neither blocked nor clear; public observations select only the reviewed close-up (5.505092ms)
+✔ current visual evidence must bind the local visible object, not merely an old learned fact (0.888891ms)
+✔ public clearance selects the changed plate while contradictory current blocked evidence rejects (0.43347ms)
+✔ real session history keeps its old eligible image and original prose after present clearance (1.450961ms)
+✔ save/rule/Canon/artifact/tree/revision/time mismatches fail before renderer invocation (2.50099ms)
+✔ raw public clearance must agree with quest and scene before the actual reader discards it (6.210253ms)
+ℹ tests 64
+ℹ suites 0
+ℹ pass 62
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 855.807438
+
+✖ failing tests:
+
+test at packages/playable-loop/companion-r04/test/build.test.mjs:23:1
+✖ production configuration and existing output directory refuse a visual build (155.918245ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    Comparison {
+  +   code: 'ERR_INVALID_ARG_TYPE'
+  -   code: 'EEXIST'
+    }
+  
+      at async TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r04/packages/playable-loop/companion-r04/test/build.test.mjs:29:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: TypeError [ERR_INVALID_ARG_TYPE]: The "paths[0]" argument must be of type string. Received undefined
+        at resolve (node:path:1257:7)
+        at resolveBuildOutput (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r04/packages/playable-loop/companion-r04/build.mjs:29:56)
+        at buildRenderer (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r04/packages/playable-loop/companion-r04/build.mjs:38:70)
+        at async waitForActual (node:assert:646:5)
+        at async strict.rejects (node:assert:769:25)
+        at async TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r04/packages/playable-loop/companion-r04/test/build.test.mjs:29:5)
+        at async Test.run (node:internal/test_runner/test:1409:7)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
+    expected: { code: 'EEXIST' },
+    operator: 'rejects',
+    diff: 'simple'
+  }
+
+test at packages/playable-loop/companion-r04/test/host.test.mjs:1:1
+✖ packages/playable-loop/companion-r04/test/host.test.mjs (228.218732ms)
+  'test failed'

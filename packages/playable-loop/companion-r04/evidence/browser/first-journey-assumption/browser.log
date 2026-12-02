@@ -1,0 +1,4 @@
+PASS Unknown rockslide at the real observation platform stays text-only
+PASS The real first rockslide observation authorizes an actual GPU obstruction image
+{"phase":"hold-historical-image-during-real-clearance","name":"Error","code":"UI_ACTION_NOT_ACCEPTED_AT_NEXT_REVISION","messageSha256":"2c27b6af7a1dfeeadfa72641fe61c8fa8389d46a87688cd5d763ef0ee035011b"}
+{"status":"FAIL","checks":2,"turns":4,"screenshots":5,"phase":"hold-historical-image-during-real-clearance","externalModel":"NOT_RUN","generatedImage":"NOT_RUN"}

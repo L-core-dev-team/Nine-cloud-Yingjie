@@ -1,0 +1,198 @@
+{
+  "method": "Direct view_image inspection of unchanged original WEBP files; no edits, generated assets or human player review.",
+  "count": 13,
+  "files": [
+    {
+      "path": "loc_luhuadu/wide.webp",
+      "bytes": 99900,
+      "sha256": "d21ccd0f794ad8dcb71fe7dc9bc2cb36c1c8c0bf546d2f7e3bbf901f916a3d93",
+      "observation": "渡船、岸边芦苇、右侧石堆、远山水面、小屋边缘；石堆状态超出单独 ferry_stuck 证据。"
+    },
+    {
+      "path": "loc_luhuadu/approach.webp",
+      "bytes": 141692,
+      "sha256": "9fd7e074d5dc634fc794c18c91d84e8195aa099cd2c204cb6efb11100a0d7334",
+      "observation": "渡船及桨、前景芦苇、右侧清晰石堆；不能仅以淤船线索授权全部动态内容。"
+    },
+    {
+      "path": "loc_luhuadu/detail.webp",
+      "bytes": 50430,
+      "sha256": "a1399a845556bf96d878ab0fc8223b9e4881722c95eafcf62ac568902ff4a84c",
+      "observation": "船内绳圈与船板；近景 subject 是船具而非堵塞，不能替代 ferry-stuck 画面。"
+    },
+    {
+      "path": "loc_luhuadu-cleared/wide.webp",
+      "bytes": 96664,
+      "sha256": "ff562569cd27689ff2c034750874c78abc7c3c01ac5bb573639f2e7db9a111ef",
+      "observation": "与 wide 近似视角，右侧石堆被移开；不是仅船自身状态变化。"
+    },
+    {
+      "path": "loc_luhuadu-cleared/approach.webp",
+      "bytes": 140990,
+      "sha256": "bce1a59e7d4dccdfb4c53547dfa1c5a2a8be32972a4afd304439f12991a5ce8f",
+      "observation": "右侧石堆移开，渡船与芦苇保留；需清障正证而不是 unknown 的否定。"
+    },
+    {
+      "path": "loc_luhuadu-cleared/detail.webp",
+      "bytes": 49922,
+      "sha256": "e24aad3766a578725d7927f77754481657d8e3187e1ed0bf300b51523d5214b9",
+      "observation": "绳圈船板近景，与未清障 detail 视觉相似；不适于证明清障的前后差别。"
+    },
+    {
+      "path": "loc_wangqitai/wide.webp",
+      "bytes": 71268,
+      "sha256": "92b8f095958489e4ab5262a5716b4442148b0f047bb3b99525ddd5dcceb28544",
+      "observation": "木制台架/地面/山水，石堆不明显；含与目标清障无关的宽景细节。"
+    },
+    {
+      "path": "loc_wangqitai/approach.webp",
+      "bytes": 125682,
+      "sha256": "bab784f4cf542d79f1245db0e8c12f39ddfe89a4e00fd102fdf615ccbe3dd492",
+      "observation": "低处船只、芦苇和局部石堆；复杂背景，非最小清障镜位。"
+    },
+    {
+      "path": "loc_wangqitai/detail.webp",
+      "bytes": 146542,
+      "sha256": "a1f6ed622d6eb802603b5e06ca5e115caf3bce8bfc85504ff86aa18160441265",
+      "observation": "大块岩石占前景，后方芦苇与地面；与 obstacle_rockslide 直接相关。"
+    },
+    {
+      "path": "loc_wangqitai/interaction.webp",
+      "bytes": 78184,
+      "sha256": "0fdf8262d0e907a117a62a18ae3eace40560a6dce33c6d0d6ae4067ae317f49e",
+      "observation": "木台边缘与山水，未清楚显示堵塞；不适于清障对照。"
+    },
+    {
+      "path": "loc_wangqitai-cleared/wide.webp",
+      "bytes": 70026,
+      "sha256": "9bcd2d8b951d3a54b064a7d9c1d513601f33d9e60c24e5594c0d9bc57f687b01",
+      "observation": "台架山水与前版本视觉相似，清障差别不直观。"
+    },
+    {
+      "path": "loc_wangqitai-cleared/approach.webp",
+      "bytes": 128054,
+      "sha256": "a78fdb3bb67d3528256b1082ac8a9b03db45c5956179ddd2d392f2a80681bad3",
+      "observation": "船/芦苇/地面和移开石头仍共同入画；不优于 detail。"
+    },
+    {
+      "path": "loc_wangqitai-cleared/detail.webp",
+      "bytes": 174588,
+      "sha256": "932694ecbc178bc6ab0e4ca565bce2acc1827ca22e97baff9ffca251349f1a24",
+      "observation": "岩石移开，空出的地面可见；能与未清障 detail 直接比较。"
+    }
+  ],
+  "recommendedCandidate": {
+    "placeId": "loc_wangqitai",
+    "camera": "detail",
+    "states": [
+      "arrival-with-current-rockslide-witness",
+      "cleared-with-public-quest-completion"
+    ],
+    "excluded": [
+      "ferry and worksite cutaways",
+      "other camera families",
+      "private/current narrative inference",
+      "unknown treated as blocked"
+    ]
+  },
+  "limits": [
+    "13 base WEBP and all 14 light WEBP of the selected detail states were visually inspected. Remaining normal/depth/mask/albedo and other camera resources have manifest hash checks, not a universal semantic review.",
+    "Bounded qualitative obstacle comparison, not proof of every pixel semantic or artistic superiority.",
+    "Selected scene has decorative ground/reeds/building fragments; candidate does not promote them to new gameplay facts."
+  ],
+  "supplementalLightingInspection": {
+    "method": "Direct view_image inspection of 14 original 640x360 light WEBP files in the two chosen detail states; no editing or brightness transformation.",
+    "count": 14,
+    "files": [
+      {
+        "path": "loc_wangqitai/detail.light-0300.webp",
+        "bytes": 48370,
+        "sha256": "42054b5325dad95857272457ad0cad16ac298bf30f8a0a42ee2d3d4d601ad8a7",
+        "observation": "未清障石堆构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai/detail.light-0350.webp",
+        "bytes": 47134,
+        "sha256": "8d78d8b04c730ef5eecf226b37685aae367faad80391d0b3e48aff99588a55e8",
+        "observation": "未清障石堆构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai/detail.light-0570.webp",
+        "bytes": 54580,
+        "sha256": "51fd2f0113481e900a5bd6d5eba7e0745c6ab26f4c7e0b1db4b4d27b8d58bcb6",
+        "observation": "未清障石堆构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai/detail.light-0840.webp",
+        "bytes": 53836,
+        "sha256": "d2c2326d8ec66e30dc834840b2ad60d1d9bcfa8f50a5bd3f6428966c562b2b25",
+        "observation": "未清障石堆构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai/detail.light-1010.webp",
+        "bytes": 47884,
+        "sha256": "8cb24711222badc15fc34b0af4df1a7f7c6de6e64a19b62edd5276060035e597",
+        "observation": "未清障石堆构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai/detail.light-1055.webp",
+        "bytes": 12112,
+        "sha256": "6a72f8fa7e83de1e42fa79143ac02d5e2edcd1a6e5a6024f96e33de40ccdc17d",
+        "observation": "未清障石堆构型保留；低照度下细节可辨性差，不能借此断言微小物体不存在。"
+      },
+      {
+        "path": "loc_wangqitai/detail.light-1170.webp",
+        "bytes": 6628,
+        "sha256": "824933c60d723186b6c4f358724902797550f191973fbc71d8b926c0689d4442",
+        "observation": "未清障石堆构型保留；低照度下细节可辨性差，不能借此断言微小物体不存在。"
+      },
+      {
+        "path": "loc_wangqitai-cleared/detail.light-0300.webp",
+        "bytes": 55500,
+        "sha256": "8e9bd61ca03f72a31825c549eb4f701f4d38ecacc76c9d46befc75499d8f2ee5",
+        "observation": "石堆已侧移、地面露出构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai-cleared/detail.light-0350.webp",
+        "bytes": 55776,
+        "sha256": "84873b65d009b929fe8d285c5a24179262bc0f7968b51da5c556760630ce5d1c",
+        "observation": "石堆已侧移、地面露出构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai-cleared/detail.light-0570.webp",
+        "bytes": 61286,
+        "sha256": "9b037dd17c01dc493f5be72c4853c4838d1213ebe4fa601d83580d315e59a6ab",
+        "observation": "石堆已侧移、地面露出构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai-cleared/detail.light-0840.webp",
+        "bytes": 63594,
+        "sha256": "775e527fe9128561115cf27277ced5d12024ff0c6eb75f0dcdb7a3107ea25adb",
+        "observation": "石堆已侧移、地面露出构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai-cleared/detail.light-1010.webp",
+        "bytes": 56480,
+        "sha256": "33fc91ef02d12b1dac08cb74fe473eb81b2dc0c0bbcfa6c57853ca39f029e7da",
+        "observation": "石堆已侧移、地面露出构型保留；未见内置人物/鸟群，墙角、木桩、芦苇/地面等装饰与基础图同场景。"
+      },
+      {
+        "path": "loc_wangqitai-cleared/detail.light-1055.webp",
+        "bytes": 15582,
+        "sha256": "a5909b8fd93b47245212b86220b3adf8cc3be8ed019e265f8846a3e723490fa5",
+        "observation": "石堆已侧移、地面露出构型保留；低照度下细节可辨性差，不能借此断言微小物体不存在。"
+      },
+      {
+        "path": "loc_wangqitai-cleared/detail.light-1170.webp",
+        "bytes": 8912,
+        "sha256": "849a3b889603396bdaa6dc4f59e338ff3db56f74ceabf6f7be5f18e8c4fb890b",
+        "observation": "石堆已侧移、地面露出构型保留；低照度下细节可辨性差，不能借此断言微小物体不存在。"
+      }
+    ]
+  },
+  "supplementalFlockInspection": {
+    "count": 1,
+    "record": "flock-visual-review.json"
+  },
+  "totalDistinctVisuallyInspected": 28
+}
