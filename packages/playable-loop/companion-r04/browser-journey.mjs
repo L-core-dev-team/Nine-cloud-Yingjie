@@ -10,6 +10,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import candidate from "./candidate.json" with { type: "json" };
 import { loadUpstream } from "../companion-r03/adapter.mjs";
@@ -39,6 +40,7 @@ report.companionSourceDigests = Object.fromEntries(await Promise.all([
 function requireCheck(ok, code) { if (!ok) throw new Error(code); }
 function check(name, ok, detail = {}, level = "real UI + authenticated HTTP + PostgreSQL") {
   checks.push({ name, status: ok ? "PASS" : "FAIL", level, ...detail });
+  writeFileSync(join(out, "browser-progress.json"), JSON.stringify({ ...report, phase }, null, 2) + "\n");
   requireCheck(ok, "JOURNEY_CHECK_FAILED"); console.log("PASS " + name);
 }
 function deferred() {
@@ -327,7 +329,16 @@ try {
   const missing = "game-" + "0".repeat(64);
   const denied = companionPage.waitForResponse(response => response.url() === companionOrigin + "/api/companion/" + missing);
   await companionPage.locator("#save-id").fill(missing); await companionPage.locator("#connect").click();
-  const rejected = await denied; await rejected.finished(); await renderTurn();
+  const rejected = await within(denied, "MISSING_SAVE_RESPONSE_TIMEOUT", 15_000);
+  // The UI deliberately rejects a non-OK fetch before reading its body. In this
+  // Chromium/Playwright run response.finished() can remain pending after 404
+  // even though the UI has already cleared. Assert the user-visible boundary
+  // directly, with a finite deadline, instead of waiting for an unrelated event.
+  await companionPage.waitForFunction(() => {
+    const root = document.getElementById("visual-companion"), stage = document.getElementById("visual-stage");
+    return !root.dataset.saveId && document.getElementById("text").textContent === "" &&
+      stage.querySelectorAll("canvas").length === 0 && getComputedStyle(stage).visibility === "hidden";
+  }, undefined, { timeout: 10_000 });
   const unavailable = await companionState();
   check("A genuine unavailable-save response removes the prior picture and prose", [403, 404].includes(rejected.status()) &&
     !unavailable.saveId && unavailable.text === "" && unavailable.visual.canvases === 0 && !unavailable.visual.visible,
@@ -343,9 +354,9 @@ try {
   report.failure = { phase, name: typeof error?.name === "string" ? error.name : "Error",
     code: /^[A-Z0-9_]{1,100}$/.test(error?.message ?? "") ? error.message : "BROWSER_OR_IO_FAILURE",
     messageSha256: sha(String(error?.message ?? "unknown")) };
+  console.error(JSON.stringify(report.failure));
   for (const [name, page] of [["failure-main", mainPage], ["failure-companion", companionPage]])
     if (page && !page.isClosed()) await capture(name, page).catch(() => {});
-  console.error(JSON.stringify(report.failure));
 } finally {
   for (const release of releasePending) release();
   await context?.close().catch(() => {}); await browser?.close().catch(() => {});
