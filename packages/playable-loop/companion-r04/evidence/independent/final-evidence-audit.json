@@ -1,0 +1,331 @@
+{
+  "performedAtUtc": "2026-12-02T16:12:00.312263+00:00",
+  "reviewer": "/root/r04_independent",
+  "level": "READ_ONLY_SOURCE_AND_RECORDED_EVIDENCE_AUDIT; NOT_A_BROWSER_RERUN",
+  "claims": [
+    {
+      "path": "REPORT.md",
+      "sha256": "d535c0e8028d91f6dd8ad7c0332489850744bade584b48ed952f5fb86b71a6cf"
+    },
+    {
+      "path": "README.md",
+      "sha256": "37230b707216d0a1c255d2305cebd3d3e08d5685c74ed66cf95da8a6275d0cb1"
+    },
+    {
+      "path": "verification.json",
+      "sha256": "c1368104ed9411b4aba64d60d077b59a3f52922c8dd8ab919ea4107a204cd9a4"
+    }
+  ],
+  "mismatches": [],
+  "gitIdentity": {
+    "local": "9d58084815454cc27706c539de3cd4806657252e",
+    "remoteCode": "00ac87298502a94bc376739b57d86bd3df311e72",
+    "localTree": "626ecafa6f349e8ffe30e3a1aee8b17c80176c12",
+    "remoteTree": "626ecafa6f349e8ffe30e3a1aee8b17c80176c12",
+    "currentHead": "9d58084815454cc27706c539de3cd4806657252e",
+    "upstreamHead": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+    "upstreamTree": "b02395d4c4136814121cbe17f38a99df57afd04c"
+  },
+  "sourceFiles": [
+    {
+      "path": "packages/playable-loop/companion-r03/adapter.mjs",
+      "sha256": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r03/client.mjs",
+      "sha256": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/browser-journey.mjs",
+      "sha256": "35e1b27930f51e710c22d2f39788866e8bbacf851bef9b6437d31dc653f9216e",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/build.mjs",
+      "sha256": "3b77f3a20ac515f45fd8272b23aadbaba1a008a6da0f80788846e39debf119b0",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/candidate.json",
+      "sha256": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/client.mjs",
+      "sha256": "91bdaecdad1d56813b3014efcc132651289a94a5abc14a3642bfd3bc7db02f43",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/host.mjs",
+      "sha256": "52668b6c3d64f71eaa40f26e240ad560c185744decdcedf49305e4dc31974796",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/flock-adversaries.test.mjs",
+      "sha256": "03af853e3bc8d986b2197361352d12a23c340f152da61eb80d01ffce4d4bcbb7",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/visual-adversaries-final.test.mjs",
+      "sha256": "5148e7f89fd5e89ad6fa90771b5d63af7d3e9645552c2a8caaa74b08d9ca37e6",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/independent/visual-asset-scope-adversary.test.mjs",
+      "sha256": "15fd512cffb51e8b14138eb9f2384cb34d931c1da0651089efb0370028983b7a",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/owned-journey.mjs",
+      "sha256": "26f320ab74725c63fa9c73d3946d59061dfe11623bdedf909e411c7abda88b8d",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.css",
+      "sha256": "f22d7317045f2087b8dd63baaae06ccd3dd10884a2d694edea11246a9673b429",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/page.html",
+      "sha256": "f6289469515f7abf3dc370c2df6021a022f76d8a2b250b737a3e2c458f31fb86",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/policy.mjs",
+      "sha256": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/renderer-entry.mjs",
+      "sha256": "f55e49af207ffa7179d5f942cd39814add96680845b764ea15197f8bdc7f7e27",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/build.test.mjs",
+      "sha256": "940f64afcfca2a468b0571bf9ba2c77f1ead441dd71c20c962fb981aeb3452e9",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/client.test.mjs",
+      "sha256": "89036e6dd02fe0564a6c541f933846e4c3cc8efb463e01beae477a8773a58088",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/controller.test.mjs",
+      "sha256": "878bbd11d25920c41a68c52a26bdad7fa5127f74d595132c024529b92eaac63b",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/fixtures.mjs",
+      "sha256": "08e3b6c2d443c05775728f68271e7d2b3bf3652d63ea7b5b68bf83cdb87b1371",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/host.test.mjs",
+      "sha256": "91f1ab01bab80113b04300d559887ceaa33be32805ccbbf7c70753226ac59222",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/overlay.test.mjs",
+      "sha256": "0e3f0a4f6c2b3a9e68360339439e55544e9ab75a7d73066a7ed4053a0b028034",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/test/policy.test.mjs",
+      "sha256": "d2ed27b3732982773fea52c0cb5b41acc904c2294d9d453728586a1ed965a801",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    },
+    {
+      "path": "packages/playable-loop/companion-r04/visual-controller.mjs",
+      "sha256": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+      "currentMatchesFixedGitBytes": true,
+      "matchesRecordedDigest": true
+    }
+  ],
+  "crossReviewDifferences": [
+    "packages/playable-loop/companion-r04/browser-journey.mjs",
+    "packages/playable-loop/companion-r04/owned-journey.mjs"
+  ],
+  "runs": [
+    {
+      "originalDirectory": "r04-visual-owned-first",
+      "archivedDirectory": "first-journey-assumption",
+      "ownerStatus": "FAIL",
+      "browserStatus": "FAIL",
+      "checks": 2,
+      "checksPass": 2,
+      "acceptedTurns": 4,
+      "browserScriptSha256": "a59d130d79f1fc3bb61e40dca4fcd96dd7f899be2c7840a036ab85c307a986d7",
+      "ownedMainCleanupCompleted": true,
+      "mainHostStatus": "PASS",
+      "postgresShutdownMessage": true,
+      "temporaryCluster": "/tmp/jx-transcendence-r02-WDMhK7",
+      "temporaryClusterAbsentAtAudit": true
+    },
+    {
+      "originalDirectory": "r04-visual-owned-second",
+      "archivedDirectory": "second-hidden-button",
+      "ownerStatus": "FAIL",
+      "browserStatus": "FAIL",
+      "checks": 6,
+      "checksPass": 6,
+      "acceptedTurns": 5,
+      "browserScriptSha256": "660df1b484e36a809939025d67d25b9618574134cd8fb1402f57011d9c8d4a5a",
+      "ownedMainCleanupCompleted": true,
+      "mainHostStatus": "PASS",
+      "postgresShutdownMessage": true,
+      "temporaryCluster": "/tmp/jx-transcendence-r02-GNucgz",
+      "temporaryClusterAbsentAtAudit": true
+    },
+    {
+      "originalDirectory": "r04-visual-owned-final",
+      "archivedDirectory": "third-unbounded-finished",
+      "ownerStatus": "FAIL",
+      "browserStatus": "FAIL",
+      "checks": 10,
+      "checksPass": 10,
+      "acceptedTurns": 7,
+      "browserScriptSha256": "0848dcd9df0726e7dd58ce8e569edf73237e156b1c93208191eedca29e88dac9",
+      "ownedMainCleanupCompleted": true,
+      "mainHostStatus": "PASS",
+      "postgresShutdownMessage": true,
+      "temporaryCluster": "/tmp/jx-transcendence-r02-hBcpFY",
+      "temporaryClusterAbsentAtAudit": true
+    },
+    {
+      "originalDirectory": "r04-denial-owned",
+      "archivedDirectory": "denial-probe",
+      "ownerStatus": "PASS",
+      "browserStatus": "PASS",
+      "checks": 1,
+      "checksPass": 1,
+      "acceptedTurns": 2,
+      "browserScriptSha256": "60ab5a1a22dfeb0d6080302830cfb59b7c5ef57234da673459558a296fa65d33",
+      "ownedMainCleanupCompleted": true,
+      "mainHostStatus": "PASS",
+      "postgresShutdownMessage": true,
+      "temporaryCluster": "/tmp/jx-transcendence-r02-tC1JuB",
+      "temporaryClusterAbsentAtAudit": true
+    },
+    {
+      "originalDirectory": "r04-visual-owned-green",
+      "archivedDirectory": "final-green",
+      "ownerStatus": "PASS",
+      "browserStatus": "PASS",
+      "checks": 12,
+      "checksPass": 12,
+      "acceptedTurns": 7,
+      "browserScriptSha256": "35e1b27930f51e710c22d2f39788866e8bbacf851bef9b6437d31dc653f9216e",
+      "ownedMainCleanupCompleted": true,
+      "mainHostStatus": "PASS",
+      "postgresShutdownMessage": true,
+      "temporaryCluster": "/tmp/jx-transcendence-r02-HW4SIi",
+      "temporaryClusterAbsentAtAudit": true
+    },
+    {
+      "originalDirectory": "r04-serve-control",
+      "archivedDirectory": "serve-control",
+      "ownerStatus": "PASS",
+      "browserStatus": "NOT_RUN",
+      "checks": 0,
+      "checksPass": 0,
+      "acceptedTurns": 0,
+      "browserScriptSha256": "35e1b27930f51e710c22d2f39788866e8bbacf851bef9b6437d31dc653f9216e",
+      "ownedMainCleanupCompleted": true,
+      "mainHostStatus": "PASS",
+      "postgresShutdownMessage": true,
+      "temporaryCluster": "/tmp/jx-transcendence-r02-CA6vre",
+      "temporaryClusterAbsentAtAudit": true
+    }
+  ],
+  "upstreamBuildFilesVerified": 1088,
+  "upstreamBuildFilesAllMatch": true,
+  "rendererBundleFilesVerified": [
+    {
+      "path": "renderer-DVXA8jEf.mjs",
+      "match": true
+    },
+    {
+      "path": "renderer-gpu-DIHpmp0_.mjs",
+      "match": true
+    },
+    {
+      "path": "renderer.mjs",
+      "match": true
+    }
+  ],
+  "evidenceIndexSnapshotSha256": "9ea19d619bf0185eb229d99bf14290ff47018ddf3492a676f770b116dc757095",
+  "evidenceFilesChecked": 138,
+  "finalScreenshots": [
+    {
+      "path": "01-unknown-at-platform.png",
+      "bytes": 190800,
+      "sha256": "0c531474fc5804f77ad94f3a173fb6f3910961a44a6232825f799f683daf0738"
+    },
+    {
+      "path": "02-blocked-canvas.png",
+      "bytes": 516920,
+      "sha256": "2ded7ffb51a0729ace0a9b4d1ef9f5d3332a121bb4b38129470c169093b78028"
+    },
+    {
+      "path": "02-blocked-current.png",
+      "bytes": 753620,
+      "sha256": "f566f37e0b9cd3333fc53a8e879971e41c0e1e1fdd3d51fe4af9fe4166694186"
+    },
+    {
+      "path": "03-cleared-canvas.png",
+      "bytes": 626212,
+      "sha256": "ebfea7cb38624f5cda35f75ea82a4040107134930ec275cd31b0f2ffeee78a72"
+    },
+    {
+      "path": "03-cleared-current.png",
+      "bytes": 847818,
+      "sha256": "b3fbfe9323c41ca5b112c4ba1078fac99e4342b1628fbaba43b2262000bd5480"
+    },
+    {
+      "path": "04-captured-history.png",
+      "bytes": 754366,
+      "sha256": "6f26a48f6915a17eec29e56c699479ff26fbaf0230cd1a5782d05792294847eb"
+    },
+    {
+      "path": "05-archive-only-after-reload.png",
+      "bytes": 210977,
+      "sha256": "26c62045ecbdea784dc6fbeb94b83dd350852c03210559388914b05fa384744b"
+    },
+    {
+      "path": "06-second-save-after-reload.png",
+      "bytes": 752971,
+      "sha256": "ef77677876dfdeabaf3333d1b5964efe1c091fd8b5a6b2e49c3c8c482a02e80f"
+    },
+    {
+      "path": "07-unavailable-clears-visual.png",
+      "bytes": 179971,
+      "sha256": "3dfe366148cfa7b003826875413333e48f135fac1a923cbd31ce8f99c394d044"
+    }
+  ],
+  "status": "PASS"
+}

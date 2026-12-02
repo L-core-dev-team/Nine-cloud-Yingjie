@@ -1,0 +1,54 @@
+{
+  "agent": "/root/r04_independent",
+  "role": "nonimplementing-adversary",
+  "git": {
+    "head": "f15c8630749d5e0fe80a62e0666b01467c2d426a",
+    "tree": "8d1b5f32b5f0aded9f796d31832608003c9cd18e"
+  },
+  "node": "v24.22.3",
+  "runs": [
+    {
+      "command": "node --permission --allow-fs-read=* packages/highlights/h3b2s/diagnostic.mjs",
+      "attempt": 1,
+      "workingDirectory": "Nine-cloud-Yingjie-r03",
+      "result": "SETUP_FAILURE",
+      "exitCode": 1,
+      "reason": "contracts dist index.js missing; zero semantic checks executed",
+      "stdout": "h3b2s-diagnostic.json",
+      "stderr": "h3b2s-diagnostic.stderr"
+    },
+    {
+      "command": "npm run build --prefix packages/contracts",
+      "result": "PASS",
+      "note": "Detached baseline; dependency directory reused from baseline checkout, lockfile unchanged"
+    },
+    {
+      "command": "node --permission --allow-fs-read=* packages/highlights/h3b2s/diagnostic.mjs",
+      "attempt": 2,
+      "workingDirectory": "yingjie-baseline",
+      "result": "KNOWN_SEMANTIC_FAIL_REPRODUCED",
+      "exitCode": 1,
+      "expectedFacts": 0,
+      "actualFacts": 1,
+      "falseDeliveryRevision": 9,
+      "stdout": "h3b2s-diagnostic-rerun.json",
+      "stderr": "h3b2s-diagnostic-rerun.stderr"
+    },
+    {
+      "command": "python -B packages/highlights/h3b2s/verify.py",
+      "result": "INTEGRITY_PASS_SEMANTIC_FAIL",
+      "exitCode": 1,
+      "observedStdout": "Evidence integrity verified. H3B2S scope safety: FAIL. Reproduced false admissions: 1"
+    }
+  ],
+  "sourceSha256": {
+    "packages/highlights/h3b2s/diagnostic.mjs": "327a240d9d38b28b9eda39ba2bbfa9f463070c0a22cd13eeffb182046bd004e5",
+    "packages/highlights/h3b2s/scope.mjs": "ca78846bbbb3e0184a71354cbb9253b980ed5011a50a3266c2db4ce2d37ca442",
+    "packages/highlights/h3b2s/replay.mjs": "0d7038d46265cbab43213b964ffa5792e8b8d8c43ddf42a9af793c9912280d32",
+    "packages/highlights/h3b2s/semantic.mjs": "f138c73a858ee71b8f201f31786880ee99694d1dc5af2e202314325f92cac70e",
+    "packages/highlights/h3b2s/verify.py": "e7921592bab7deb91f630ed4a3e268fb110c79f681b514d182929681732437b3",
+    "packages/contracts/package-lock.json": "3a2a5ee32febb9f9dd78d1be2b922fea8035c18d52171ce0d88f14cd2184d035",
+    "packages/contracts/dist/index.js": "384c8167ad92ad4c936a965af64a7ef03322b3064766f8fedabc3dc53e08414a"
+  },
+  "scope": "Offline synthetic completed-history replay; no authenticated native game, PG, browser, image load, provider, or production path executed"
+}

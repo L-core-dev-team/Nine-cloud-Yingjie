@@ -1,0 +1,32 @@
+✔ actual local HTTP serves only 24 hashed reviewed assets and the checked renderer build (55.11712ms)
+✖ actual host rejects foreign origins, writes, and forwarding paths without invoking reader (21.453353ms)
+✔ changed renderer bytes and wrong build source binding are rejected before HTTP startup (13.248094ms)
+✔ an actual changed selected image is rejected against the pinned upstream media manifest (5.614008ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 260.800074
+
+✖ failing tests:
+
+test at packages/playable-loop/companion-r04/test/host.test.mjs:38:1
+✖ actual host rejects foreign origins, writes, and forwarding paths without invoking reader (21.453353ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 403
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r04/packages/playable-loop/companion-r04/test/host.test.mjs:46:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 403,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

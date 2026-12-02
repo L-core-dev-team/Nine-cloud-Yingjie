@@ -1,0 +1,95 @@
+{
+  "method": "All tracked JS/TS/MJS/Python source, excluding retained evidence only; literal names and paths. Static evidence, not proof against arbitrary evaluated code.",
+  "refs": [
+    {
+      "path": "packages/highlights/h3b2s/bench.mjs",
+      "line": 4,
+      "text": "import {replayHighlights3B2S} from \"./replay.mjs\";"
+    },
+    {
+      "path": "packages/highlights/h3b2s/bench.mjs",
+      "line": 10,
+      "text": "    replayHighlights3B2S(ctx);"
+    },
+    {
+      "path": "packages/highlights/h3b2s/bench.mjs",
+      "line": 13,
+      "text": "        replayHighlights3B2S(ctx,null,t);"
+    },
+    {
+      "path": "packages/highlights/h3b2s/diagnostic.mjs",
+      "line": 4,
+      "text": "import {replayHighlights3B2S} from \"./replay.mjs\";"
+    },
+    {
+      "path": "packages/highlights/h3b2s/diagnostic.mjs",
+      "line": 7,
+      "text": "const result=replayHighlights3B2S(contexts(\"post-held-puppet\",texts).at(-1));"
+    },
+    {
+      "path": "packages/highlights/h3b2s/measure.mjs",
+      "line": 7,
+      "text": "import {replayHighlights3B2S} from \"./replay.mjs\";"
+    },
+    {
+      "path": "packages/highlights/h3b2s/measure.mjs",
+      "line": 8,
+      "text": "const dir=\"packages/highlights/test/h3b2s/\";"
+    },
+    {
+      "path": "packages/highlights/h3b2s/measure.mjs",
+      "line": 38,
+      "text": "    const runs={h3a:replayHighlights3A(ctx),h3b:replayHighlights3B(ctx,suggestNarrativeCandidates),h3b2:replayHighlights3B2(ctx),h3b2s:replayHighlights3B2S(ctx)};"
+    },
+    {
+      "path": "packages/highlights/h3b2s/prefix.mjs",
+      "line": 9,
+      "text": "import {replayHighlights3B2S as replay} from \"./replay.mjs\";"
+    },
+    {
+      "path": "packages/highlights/h3b2s/replay.mjs",
+      "line": 8,
+      "text": "export const method=\"narrative-highlight/3b2s\";"
+    },
+    {
+      "path": "packages/highlights/h3b2s/replay.mjs",
+      "line": 18,
+      "text": "export function replayHighlights3B2S(ctx,wire=null,timing={}){"
+    },
+    {
+      "path": "packages/highlights/h3b2s/safety.mjs",
+      "line": 8,
+      "text": "import {replayHighlights3B2S as replay} from \"./replay.mjs\";"
+    },
+    {
+      "path": "packages/highlights/h3b2s/safety.mjs",
+      "line": 11,
+      "text": "for(const c of lines(\"packages/highlights/test/h3b2s/hostile.jsonl\")){"
+    },
+    {
+      "path": "packages/native-facts/test/regression.py",
+      "line": 28,
+      "text": "    run([sys.executable,\"-B\",\"packages/highlights/h3b2s/compat.py\",tmp],0,None)"
+    },
+    {
+      "path": "packages/native-facts/test/regression.py",
+      "line": 34,
+      "text": "prefix=run(node+[\"packages/highlights/h3b2s/prefix.mjs\"],0,\"json\")"
+    },
+    {
+      "path": "packages/native-facts/test/regression.py",
+      "line": 35,
+      "text": "safety=run(node+[\"packages/highlights/h3b2s/safety.mjs\"],0,\"json\")"
+    },
+    {
+      "path": "packages/native-facts/test/regression.py",
+      "line": 37,
+      "text": "diag=run(node+[\"packages/highlights/h3b2s/diagnostic.mjs\"],1,\"json\")"
+    },
+    {
+      "path": "packages/native-facts/test/regression.py",
+      "line": 38,
+      "text": "message=run([sys.executable,\"-B\",\"packages/highlights/h3b2s/verify.py\"],1,\"text\")"
+    }
+  ]
+}

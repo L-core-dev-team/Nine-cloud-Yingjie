@@ -1,0 +1,16 @@
+✔ V1 a genuine captured past stays drawable after clearance, but cannot be silently promoted to current (4.104221ms)
+✔ V2 unknown, remembered-only and current blockage are different public states; positive and negative knowledge both remain usable (5.451834ms)
+✔ V3 an authorized picture belongs to its exact save, rule, Canon, artifact, tree, revision and opaque session (1.684955ms)
+✔ V4 malformed clearance cannot exploit the upstream readView schema gap through the actual adapter (10.093754ms)
+✔ V5 older-ticket same-revision prose enrichment preserves the already selected picture and renderer (1.370982ms)
+✔ V6 a delayed old renderer cannot paint over a newer clearance or an explicitly selected historical capture (0.622288ms)
+✔ V7 delayed decoded layers cannot revive an invalidated auth scope even when the new scope uses the exact same plate (6.117551ms)
+✔ V8 an unknown or failed new selection immediately removes the old current image while text remains independently available (1.305435ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 277.712182

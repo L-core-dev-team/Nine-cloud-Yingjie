@@ -1,0 +1,27 @@
+{
+  "path": "art/tianguang/runtime/loc_wangqitai/detail.flock.webp",
+  "bytes": 17338,
+  "sha256": "25643b0f3df522e6a9f31379b366e355aa22ced0e256a875a2cc111d62ae83f1",
+  "width": 1280,
+  "height": 720,
+  "mode": "RGBA",
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "method": "Direct view_image inspection of unchanged existing transparent WEBP, no image generation/editing.",
+  "observation": "灰黑色鸦形叠层分布于各岩石位置，画面含约十余个可辨鸟形及裁边部分，不把镜框内数量等同整群数量。",
+  "positiveEvidence": {
+    "path": "packages/content/src/prologue/prologue-v1.ts",
+    "sourceSha256": "5a73149978919112d2ec2e29064a0c82e5c487c68b46444d9b5699b00fb49d7a",
+    "entry": "clue_rockslide",
+    "text": "灰羽鸦在石上落着，几十只，一动不动。"
+  },
+  "limits": [
+    "Only current clue_rockslide + corresponding visible object and fact anchor in pinned rule/Canon scope can authorize the blocked plate and flock layer.",
+    "No independent bird relocation/scope path is implemented in this pinned runtime; extending that semantic requires new review.",
+    "Cleared terrain does not prove birds absent. Original clear and clear_wounded text say some birds return to the rocks; current domain does not remove npcPresence.",
+    "Existing flock is positioned for blocked rocks; reusing it over shifted cleared rocks without review can misplace birds.",
+    "If cleared terrain is retained, explicitly mark bird depiction as incomplete/not represented; do not count full-scene bird continuity as PASS."
+  ]
+}

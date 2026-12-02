@@ -1,0 +1,88 @@
+{
+  "agent": "/root/r04_independent",
+  "role": "nonimplementing-adversary",
+  "recordedAt": "2026-12-02T15:52:06.724317+00:00",
+  "commands": {
+    "initial8": "R04_YINGJIE_CHECKOUT=<yj-r04> R04_UPSTREAM_CHECKOUT=<main-pinned> node --test visual-adversaries.test.mjs",
+    "I9red": "R04_UPSTREAM_CHECKOUT=<main-pinned> R04_POLICY_DIRECTORY=<evidence>/initial-visual-candidate node --test visual-asset-scope-adversary.test.mjs",
+    "final9": "R04_YINGJIE_CHECKOUT=<yj-r04> R04_UPSTREAM_CHECKOUT=<main-pinned> R04_POLICY_DIRECTORY=<yj-r04>/packages/playable-loop/companion-r04 node --test visual-adversaries-final.test.mjs visual-asset-scope-adversary.test.mjs"
+  },
+  "results": [
+    {
+      "id": "initial-wide-scope-eight",
+      "pass": 8,
+      "fail": 0,
+      "skip": 0,
+      "log": "visual-adversaries-first.log",
+      "limitation": "Did not detect the depicted rock pile beyond ferry knowledge; later I9 invalidated semantic sufficiency of initial wide policy."
+    },
+    {
+      "id": "initial-wide-scope-eight-confirmation",
+      "pass": 8,
+      "fail": 0,
+      "skip": 0,
+      "log": "visual-adversaries-confirm.log",
+      "additionalCoverage": false,
+      "sourceStable": true
+    },
+    {
+      "id": "I9-red",
+      "pass": 0,
+      "fail": 1,
+      "skip": 0,
+      "log": "visual-asset-scope-red.log",
+      "policyDirectory": "initial-visual-candidate"
+    },
+    {
+      "id": "I9-green",
+      "pass": 1,
+      "fail": 0,
+      "skip": 0,
+      "log": "visual-asset-scope-green.log",
+      "sameTestBytesAsRed": true
+    },
+    {
+      "id": "final-narrow-scope-nine",
+      "pass": 9,
+      "fail": 0,
+      "skip": 0,
+      "log": "visual-adversaries-final-first.log",
+      "note": "8 adapted groups + same I9; not the same eight original bytes, and not additive coverage with reruns."
+    }
+  ],
+  "executionLevel": "COMPONENT_SYNTHETIC_PUBLIC_WIRE_AND_GPU_BOUNDARY",
+  "notRun": [
+    "native-game PostgreSQL journey",
+    "browser",
+    "actual WebGL shader or texture decode",
+    "external model",
+    "image generation",
+    "production",
+    "human literary/art evaluation"
+  ],
+  "Yingjie": {
+    "head": "4cd24e013b645a1396972493466111746457a08a",
+    "tree": "8d1b5f32b5f0aded9f796d31832608003c9cd18e",
+    "sourceSha256": {
+      "packages/playable-loop/companion-r04/policy.mjs": "ae100a6781c131b0bf8b176873113071933208ebb8c59a78d9c7be59e9e977b1",
+      "packages/playable-loop/companion-r04/visual-controller.mjs": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+      "packages/playable-loop/companion-r04/candidate.json": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+      "packages/playable-loop/companion-r03/adapter.mjs": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+      "packages/playable-loop/companion-r03/client.mjs": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2"
+    }
+  },
+  "main": {
+    "head": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceSha256": {
+      "packages/scene/src/index.ts": "21384bdfe9ac59f957e7bc37628b2bc35f02bf1185bbfda5859eb187a615658d",
+      "apps/web/src/tianguang/director.ts": "e7c1d3a6d8b9e18a1d22166746a579446ec3287139b8d0fb505d052c58a3cd25",
+      "packages/world/dist/index.js": "364065ad877bf8d37810b998952ca34c190d58d040658bcea15c6cf638e9d7c2"
+    }
+  },
+  "testSha256": {
+    "visual-adversaries.test.mjs": "1a8982a9a456e896c8253a67c6f699a47308d101c11b4c36dbe986e8009ac5be",
+    "visual-adversaries-final.test.mjs": "5148e7f89fd5e89ad6fa90771b5d63af7d3e9645552c2a8caaa74b08d9ca37e6",
+    "visual-asset-scope-adversary.test.mjs": "15fd512cffb51e8b14138eb9f2384cb34d931c1da0651089efb0370028983b7a"
+  }
+}

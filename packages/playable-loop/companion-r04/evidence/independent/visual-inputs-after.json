@@ -1,0 +1,17 @@
+{
+  "inputsStable": true,
+  "sources": {
+    "Yingjie": {
+      "packages/playable-loop/companion-r04/policy.mjs": "ed0dc0b73a2ed51a58a9668d76a83a8afcd90eb2fd53a239bd387fa4cf0a0805",
+      "packages/playable-loop/companion-r04/visual-controller.mjs": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+      "packages/playable-loop/companion-r04/candidate.json": "7313697c826c2ff8d4d407c7b3e46ddb832557817346cffc84bd4c07b19bbd32",
+      "packages/playable-loop/companion-r03/adapter.mjs": "1c26ba1af910307ab4be996626ee7d214b464a1612ba21e83763566b668c393d",
+      "packages/playable-loop/companion-r03/client.mjs": "7283f2fd230e26c31d6be62c6d86d8e759ae277f4e002859282c3b575f3102e2"
+    },
+    "main": {
+      "packages/scene/src/index.ts": "21384bdfe9ac59f957e7bc37628b2bc35f02bf1185bbfda5859eb187a615658d",
+      "apps/web/src/tianguang/director.ts": "e7c1d3a6d8b9e18a1d22166746a579446ec3287139b8d0fb505d052c58a3cd25",
+      "packages/world/dist/index.js": "364065ad877bf8d37810b998952ca34c190d58d040658bcea15c6cf638e9d7c2"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "direct-final-helper-invocation-no-build-no-product-writes",
+  "command": "node --input-type=module -",
+  "cases": [
+    {
+      "name": "plain-inside",
+      "expectedAllowed": false,
+      "actualAllowed": false,
+      "pass": true,
+      "error": "BUILD_OUTSIDE_UPSTREAM_REQUIRED"
+    },
+    {
+      "name": "dotdot-name-inside",
+      "expectedAllowed": false,
+      "actualAllowed": false,
+      "pass": true,
+      "error": "BUILD_OUTSIDE_UPSTREAM_REQUIRED"
+    },
+    {
+      "name": "pinned-root-itself",
+      "expectedAllowed": false,
+      "actualAllowed": false,
+      "pass": true,
+      "error": "BUILD_OUTSIDE_UPSTREAM_REQUIRED"
+    },
+    {
+      "name": "symlink-parent-inside",
+      "expectedAllowed": false,
+      "actualAllowed": false,
+      "pass": true,
+      "error": "BUILD_OUTSIDE_UPSTREAM_REQUIRED"
+    },
+    {
+      "name": "ordinary-outside",
+      "expectedAllowed": true,
+      "actualAllowed": true,
+      "pass": true,
+      "resolved": "/tmp/r04-build-path-crossreview-2jgzSb/outside-output"
+    }
+  ]
+}

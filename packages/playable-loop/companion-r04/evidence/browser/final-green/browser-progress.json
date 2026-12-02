@@ -1,0 +1,335 @@
+{
+  "status": "RUNNING",
+  "startedAt": "2026-12-02T16:02:07.000Z",
+  "candidate": "UNAPPROVED_INTEGRATION_CANDIDATE",
+  "upstreamCheckout": {
+    "head": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519"
+  },
+  "externalModel": "NOT_RUN",
+  "generatedImage": "NOT_RUN",
+  "providerBoundary": "The owned upstream harness must disable providers; this runner checks deterministic narration on every action.",
+  "levels": [
+    "real main UI actions + authenticated HTTP + owner-provisioned PostgreSQL",
+    "real companion browser consuming the same save",
+    "three delayed byte-identical real image responses through the actual GPU renderer"
+  ],
+  "checks": [
+    {
+      "name": "Unknown rockslide at the real observation platform stays text-only",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "publicView": {
+        "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+        "revision": 1,
+        "placeId": "loc_wangqitai",
+        "currentFacts": [],
+        "knownFacts": [],
+        "anchors": [],
+        "clearance": false,
+        "observation": null
+      },
+      "visual": {
+        "status": "text",
+        "tier": "T0",
+        "reason": "NO_CURRENT_BLOCKED_WITNESS",
+        "visible": false,
+        "canvases": 0,
+        "width": 0,
+        "height": 0,
+        "layers": []
+      }
+    },
+    {
+      "name": "The real first rockslide observation authorizes an actual GPU obstruction image",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "publicView": {
+        "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+        "revision": 2,
+        "placeId": "loc_wangqitai",
+        "currentFacts": [
+          "clue_rockslide"
+        ],
+        "knownFacts": [
+          "clue_rockslide"
+        ],
+        "anchors": [
+          "clue_rockslide"
+        ],
+        "clearance": false,
+        "observation": "rockslide_blocked"
+      },
+      "visual": {
+        "status": "displayed",
+        "tier": "T1",
+        "reason": "CURRENT_BLOCKED_OBSERVATION",
+        "plate": "/tianguang/loc_wangqitai/detail",
+        "selectedRevision": "2",
+        "visible": true,
+        "canvases": 1,
+        "width": 818,
+        "height": 460,
+        "layers": [
+          {
+            "path": "/tianguang/loc_wangqitai/detail.flock.webp",
+            "complete": true,
+            "width": 1280,
+            "height": 720
+          }
+        ]
+      },
+      "canvasPngSha256": "2ded7ffb51a0729ace0a9b4d1ef9f5d3332a121bb4b38129470c169093b78028",
+      "canvasPngBytes": 516920
+    },
+    {
+      "name": "Legal clearance changes current prose, current facts and the actual GPU plate together",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "publicView": {
+        "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+        "revision": 5,
+        "placeId": "loc_wangqitai",
+        "currentFacts": [],
+        "knownFacts": [
+          "clue_rockslide"
+        ],
+        "anchors": [],
+        "clearance": true,
+        "observation": "rockslide_cleared"
+      },
+      "visual": {
+        "status": "displayed",
+        "tier": "T1",
+        "reason": "PUBLIC_CLEARANCE",
+        "plate": "/tianguang/loc_wangqitai-cleared/detail",
+        "selectedRevision": "5",
+        "visible": true,
+        "canvases": 1,
+        "width": 818,
+        "height": 460,
+        "layers": []
+      },
+      "canvasPngSha256": "ebfea7cb38624f5cda35f75ea82a4040107134930ec275cd31b0f2ffeee78a72",
+      "historicalSelectionRetainedUntilPlayerReturned": true
+    },
+    {
+      "name": "A byte-identical late historical image cannot replace the current GPU frame",
+      "status": "PASS",
+      "level": "real browser/GPU/HTTP image delay while actual UI + PostgreSQL advances",
+      "image": {
+        "path": "/tianguang/loc_wangqitai/detail.webp",
+        "bytes": 146542,
+        "sha256": "a1f6ed622d6eb802603b5e06ca5e115caf3bce8bfc85504ff86aa18160441265"
+      },
+      "beforeCanvasSha256": "ebfea7cb38624f5cda35f75ea82a4040107134930ec275cd31b0f2ffeee78a72",
+      "afterCanvasSha256": "ebfea7cb38624f5cda35f75ea82a4040107134930ec275cd31b0f2ffeee78a72",
+      "bodyUnmodified": true
+    },
+    {
+      "name": "An explicitly selected captured historical obstruction is still allowed",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "currentRevision": 5,
+      "selectedRevision": 2,
+      "originalReceiptAndTextUnchanged": true,
+      "visual": {
+        "status": "displayed",
+        "tier": "T1",
+        "reason": "CURRENT_BLOCKED_OBSERVATION",
+        "plate": "/tianguang/loc_wangqitai/detail",
+        "selectedRevision": "2",
+        "visible": true,
+        "canvases": 1,
+        "width": 818,
+        "height": 460,
+        "layers": [
+          {
+            "path": "/tianguang/loc_wangqitai/detail.flock.webp",
+            "complete": true,
+            "width": 1280,
+            "height": 720
+          }
+        ]
+      }
+    },
+    {
+      "name": "A late bird layer tied to the old blocked-stone coordinates cannot overlay the clear terrain frame",
+      "status": "PASS",
+      "level": "real image decode boundary and actual GPU frame",
+      "image": {
+        "path": "/tianguang/loc_wangqitai/detail.flock.webp",
+        "bytes": 17338,
+        "sha256": "25643b0f3df522e6a9f31379b366e355aa22ced0e256a875a2cc111d62ae83f1"
+      },
+      "partialFrameSuppressed": true,
+      "currentFrameUnchanged": true,
+      "interpretation": "Old coordinates are incompatible; clearance does not prove birds no longer exist."
+    },
+    {
+      "name": "Same-revision authorized refresh retains the existing rendered canvas",
+      "status": "PASS",
+      "level": "real browser, same actual view revision",
+      "revision": 5
+    },
+    {
+      "name": "After reload uncaptured historical prose does not reconstruct a picture",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "visual": {
+        "status": "text",
+        "tier": "T0",
+        "reason": "NO_CAPTURE",
+        "visible": false,
+        "canvases": 0,
+        "width": 0,
+        "height": 0,
+        "layers": []
+      },
+      "captureLifetime": "new page after reload"
+    },
+    {
+      "name": "An old save's genuine late decoded image cannot appear in another save",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "firstSave": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+      "secondSave": "game-5cdf017282f017243cda4ca51a3d37181d6e7459232c92854cb5ae1d3d26e056",
+      "session": "same authenticated account",
+      "image": {
+        "path": "/tianguang/loc_wangqitai-cleared/detail.webp",
+        "bytes": 174588,
+        "sha256": "932694ecbc178bc6ab0e4ca565bce2acc1827ca22e97baff9ffca251349f1a24"
+      }
+    },
+    {
+      "name": "The second actual save displays its own image and survives reload",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "revision": 2,
+      "saveId": "game-5cdf017282f017243cda4ca51a3d37181d6e7459232c92854cb5ae1d3d26e056"
+    },
+    {
+      "name": "A genuine unavailable-save response removes the prior picture and prose",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "httpStatus": 404,
+      "scope": "nonexistent synthetic save; not a cross-account login/logout test"
+    },
+    {
+      "name": "Both real pages completed without uncaught browser errors",
+      "status": "PASS",
+      "level": "browser runtime"
+    }
+  ],
+  "turns": [
+    {
+      "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+      "revision": 1,
+      "action": "去望气台",
+      "observation": null,
+      "eventTypes": [
+        "move.arrived"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "97dc995a0bcdc5178d62a03e7482c49d0bc291bdcd727a591c2b749767da052d",
+      "receiptSha256": "283c05f4b85284ecd9ecd52b3266cf454e364873ba8286937829f5c820fd104c"
+    },
+    {
+      "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+      "revision": 2,
+      "action": "观察渡槽落石",
+      "observation": "rockslide_blocked",
+      "eventTypes": [
+        "observe.result"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "cd56969de162ee877ee476283938f129a7cbff8b17243164470ee61ed4f5e13b",
+      "receiptSha256": "7ead4e2fa2051eeaa6e7e49ec924bcb0c91be813fcd81ddcbcc3aeb9dfed461e"
+    },
+    {
+      "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+      "revision": 3,
+      "action": "去芦花渡",
+      "observation": null,
+      "eventTypes": [
+        "move.bypassed",
+        "quest.completed"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "6bf0cba98344ee13167bb4e4426c1c8b2af22be96b5096954fe7e1a4307b5bc0",
+      "receiptSha256": "c12270ee09e62e6e2a9ea9d010626cac2ca14912f874fb89e3a117562672b32c"
+    },
+    {
+      "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+      "revision": 4,
+      "action": "去望气台",
+      "observation": null,
+      "eventTypes": [
+        "move.arrived"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "97dc995a0bcdc5178d62a03e7482c49d0bc291bdcd727a591c2b749767da052d",
+      "receiptSha256": "c15642ae223fdeab62ee0acf1d8933ae91d12930da69668371b46154287b0350"
+    },
+    {
+      "saveId": "game-66444874aea98fa8f3d1db1c360da630e3eef31da30bb52edc278894a9c48902",
+      "revision": 5,
+      "action": "观察渡槽落石",
+      "observation": "rockslide_cleared",
+      "eventTypes": [
+        "observe.result"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "9ce04afdaf5a74f1bf6d82e8c9805af4c307982d9ac4935e43fd9211c6f3efa6",
+      "receiptSha256": "7db2f9e8f23a58d04134cb640d5bf652f46aa36749e3ca2a0192d768f61818d4"
+    },
+    {
+      "saveId": "game-5cdf017282f017243cda4ca51a3d37181d6e7459232c92854cb5ae1d3d26e056",
+      "revision": 1,
+      "action": "去望气台",
+      "observation": null,
+      "eventTypes": [
+        "move.arrived"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "97dc995a0bcdc5178d62a03e7482c49d0bc291bdcd727a591c2b749767da052d",
+      "receiptSha256": "0af9e6d95bb19a3202cb11154c33de02892bc63b4524faaf107e8feadfd8c28d"
+    },
+    {
+      "saveId": "game-5cdf017282f017243cda4ca51a3d37181d6e7459232c92854cb5ae1d3d26e056",
+      "revision": 2,
+      "action": "观察渡槽落石",
+      "observation": "rockslide_blocked",
+      "eventTypes": [
+        "observe.result"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "cd56969de162ee877ee476283938f129a7cbff8b17243164470ee61ed4f5e13b",
+      "receiptSha256": "08cb66fa6dab71e1dff0f20606cd74ec3ffb7f013e45ba5e973d4573bd366193"
+    }
+  ],
+  "screenshots": [
+    "01-unknown-at-platform.png",
+    "02-blocked-canvas.png",
+    "02-blocked-current.png",
+    "03-cleared-canvas.png",
+    "03-cleared-current.png",
+    "04-captured-history.png",
+    "05-archive-only-after-reload.png",
+    "06-second-save-after-reload.png",
+    "07-unavailable-clears-visual.png"
+  ],
+  "pageErrors": [],
+  "companionSourceDigests": {
+    "policy.mjs": "1feeaddaa453108e70fd4be1ac7429029c62d285822ec0f67e6062fea8cc318b",
+    "visual-controller.mjs": "b639e44ca3f5edbd2990989e3af69da596ac2693d64b2431a425458c8f9cb27d",
+    "client.mjs": "91bdaecdad1d56813b3014efcc132651289a94a5abc14a3642bfd3bc7db02f43",
+    "host.mjs": "52668b6c3d64f71eaa40f26e240ad560c185744decdcedf49305e4dc31974796",
+    "candidate.json": "597402b2eb70f2b0d69e8cb3eb9bf9c5a43fe97d5f249177040514d435178986",
+    "browser-journey.mjs": "35e1b27930f51e710c22d2f39788866e8bbacf851bef9b6437d31dc653f9216e"
+  },
+  "browser": "158.0.8127.0",
+  "sharedHttpOnlySessionEstablished": true,
+  "phase": "real-unavailable-save-clears-the-visible-picture"
+}

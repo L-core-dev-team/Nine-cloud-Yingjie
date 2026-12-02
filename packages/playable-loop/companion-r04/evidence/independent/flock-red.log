@@ -1,0 +1,35 @@
+✖ F1 the current public rockslide clue authorizes the existing blocked-coordinate flock; history retains it, unknown and cleared ground do not reuse it (6.23295ms)
+✔ F2 a delayed flock decode cannot attach after auth-scope replacement or after selecting cleared ground (10.897358ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 287.066319
+
+✖ failing tests:
+
+test at flock-adversaries.test.mjs:46:1
+✖ F1 the current public rockslide clue authorizes the existing blocked-coordinate flock; history retains it, unknown and cleared ground do not reuse it (6.23295ms)
+  AssertionError [ERR_ASSERTION]: clue_rockslide explicitly describes grey crows on the rocks; the reviewed blocked picture must include its existing flock layer
+  + actual - expected
+  
+  + []
+  - [
+  -   '/tianguang/loc_wangqitai/detail.flock.webp'
+  - ]
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/r04-independent/flock-adversaries.test.mjs:53:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [ '/tianguang/loc_wangqitai/detail.flock.webp' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

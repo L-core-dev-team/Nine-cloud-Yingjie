@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-02T15:43:46.814706+00:00",
+  "head": "4cd24e013b645a1396972493466111746457a08a",
+  "tree": "8d1b5f32b5f0aded9f796d31832608003c9cd18e",
+  "commands": [
+    {
+      "name": "diagnostic",
+      "command": [
+        "node",
+        "--permission",
+        "--allow-fs-read=*",
+        "packages/highlights/h3b2s/diagnostic.mjs"
+      ],
+      "exit": 1,
+      "stdoutSha256": "8b6ec449bb835e9ae2a9519edcaafd3edf2628a35fae4ce53dcb2afc06000218",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "integrity",
+      "command": [
+        "python",
+        "-B",
+        "packages/highlights/h3b2s/verify.py"
+      ],
+      "exit": 1,
+      "stdoutSha256": "831e66724ea39d65556fb8b8912ff292677f678e1fd39a8e404e230757ba34b6",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

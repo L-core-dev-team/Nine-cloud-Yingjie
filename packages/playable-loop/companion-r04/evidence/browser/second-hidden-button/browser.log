@@ -1,0 +1,8 @@
+PASS Unknown rockslide at the real observation platform stays text-only
+PASS The real first rockslide observation authorizes an actual GPU obstruction image
+PASS Legal clearance changes current prose, current facts and the actual GPU plate together
+PASS A byte-identical late historical image cannot replace the current GPU frame
+PASS An explicitly selected captured historical obstruction is still allowed
+PASS A late bird layer tied to the old blocked-stone coordinates cannot overlay the clear terrain frame
+{"phase":"same-revision-refresh-does-not-reload-image","name":"TimeoutError","code":"BROWSER_OR_IO_FAILURE","messageSha256":"2fbef688fc7145ec1fceb67a76286f0f69c74d924f0cf97e2e073b4730c43506"}
+{"status":"FAIL","checks":6,"turns":5,"screenshots":8,"phase":"same-revision-refresh-does-not-reload-image","externalModel":"NOT_RUN","generatedImage":"NOT_RUN"}

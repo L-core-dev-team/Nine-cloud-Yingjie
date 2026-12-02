@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "startedAt": "2026-12-02T16:00:43.384Z",
+  "candidate": "UNAPPROVED_INTEGRATION_CANDIDATE",
+  "upstreamCheckout": {
+    "head": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519"
+  },
+  "externalModel": "NOT_RUN",
+  "generatedImage": "NOT_RUN",
+  "providerBoundary": "The owned upstream harness must disable providers; this runner checks deterministic narration on every action.",
+  "levels": [
+    "real main UI actions + authenticated HTTP + owner-provisioned PostgreSQL",
+    "real companion browser consuming the same save",
+    "three delayed byte-identical real image responses through the actual GPU renderer"
+  ],
+  "checks": [
+    {
+      "name": "Actual denial clears picture and text",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "networkFinished": "FINISHED_TIMEOUT",
+      "raf": "PASS"
+    }
+  ],
+  "turns": [
+    {
+      "saveId": "game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9",
+      "revision": 1,
+      "action": "去望气台",
+      "observation": null,
+      "eventTypes": [
+        "move.arrived"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "97dc995a0bcdc5178d62a03e7482c49d0bc291bdcd727a591c2b749767da052d",
+      "receiptSha256": "69395231d4345f9addd67c966ad7b95b357bec0fffe10e06026068833385d3e2"
+    },
+    {
+      "saveId": "game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9",
+      "revision": 2,
+      "action": "观察渡槽落石",
+      "observation": "rockslide_blocked",
+      "eventTypes": [
+        "observe.result"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "cd56969de162ee877ee476283938f129a7cbff8b17243164470ee61ed4f5e13b",
+      "receiptSha256": "d48f1510862931b204a6e9c02e738834e69799ad170137b88ae4353a5df53135"
+    }
+  ],
+  "screenshots": [
+    "probe-denied.png"
+  ],
+  "pageErrors": [],
+  "browser": "158.0.8127.0",
+  "wireEvents": [
+    {
+      "event": "response",
+      "status": 200,
+      "path": "/api/companion/game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9"
+    },
+    {
+      "event": "finished",
+      "path": "/api/companion/game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9"
+    },
+    {
+      "event": "response",
+      "status": 200,
+      "path": "/api/companion/game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9"
+    },
+    {
+      "event": "finished",
+      "path": "/api/companion/game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9"
+    },
+    {
+      "event": "response",
+      "status": 200,
+      "path": "/api/companion/game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9"
+    },
+    {
+      "event": "finished",
+      "path": "/api/companion/game-aad7b81ad6d7e90b3c62d06dd3db1aa93cc9aa521aa6963230a7726b8c9aecf9"
+    },
+    {
+      "event": "response",
+      "status": 404,
+      "path": "/api/companion/game-0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "event": "response",
+      "status": 404,
+      "path": "/api/companion/game-0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "event": "response",
+      "status": 404,
+      "path": "/api/companion/game-0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "event": "response",
+      "status": 404,
+      "path": "/api/companion/game-0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "rejectedStatus": 404,
+  "networkFinished": "FINISHED_TIMEOUT",
+  "afterDenied": {
+    "revision": null,
+    "text": "",
+    "anchors": [],
+    "history": [],
+    "visual": {
+      "status": "text",
+      "tier": "T0",
+      "reason": "NO_CAPTURE",
+      "visible": false,
+      "canvases": 0,
+      "width": 0,
+      "height": 0,
+      "layers": []
+    }
+  },
+  "raf": "PASS",
+  "completedAt": "2026-12-02T16:01:12.683Z"
+}

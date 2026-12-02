@@ -1,0 +1,19 @@
+✔ F1 the current public rockslide clue authorizes the existing blocked-coordinate flock; history retains it, unknown and cleared ground do not reuse it (13.83005ms)
+✔ F2 a delayed flock decode cannot attach after auth-scope replacement or after selecting cleared ground (9.053709ms)
+✔ V1 a genuine captured past stays drawable after clearance, but cannot be silently promoted to current (3.293696ms)
+✔ V2 unknown, remembered-only and current blockage are different public states; positive and negative knowledge both remain usable (1.469526ms)
+✔ V3 an authorized picture belongs to its exact save, rule, Canon, artifact, tree, revision and opaque session (1.441365ms)
+✔ V4 malformed clearance cannot exploit the upstream readView schema gap through the actual adapter (14.422739ms)
+✔ V5 older-ticket same-revision prose enrichment preserves the already selected picture and renderer (1.481814ms)
+✔ V6 a delayed old renderer cannot paint over a newer clearance or an explicitly selected historical capture (4.839725ms)
+✔ V7 late image loading cannot revive an invalidated auth scope even when the new scope uses the exact same plate (1.175624ms)
+✔ V8 an unknown or failed new selection immediately removes the old current image while text remains independently available (0.506076ms)
+✔ I9 a visible rock pile in the authentic ferry-wide plate is not authorized by ferry-only knowledge (5.128851ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 244.382811
