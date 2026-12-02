@@ -1,0 +1,51 @@
+✖ a successful connection updates the reload URL and an old response cannot restore the old save (9.996235ms)
+✔ invalid input and denied connections do not replace the last successful save URL (3.219172ms)
+✖ historical clearance wording names the snapshot time while current wording stays current (1.798825ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 1
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 213.593728
+
+✖ failing tests:
+
+test at packages/playable-loop/companion-r03/test/client.test.mjs:136:1
+✖ a successful connection updates the reload URL and an old response cannot restore the old save (9.996235ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '?saveId=game-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+  - '?saveId=game-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb'
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/test/client.test.mjs:145:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '?saveId=game-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+    expected: '?saveId=game-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at packages/playable-loop/companion-r03/test/client.test.mjs:171:1
+✖ historical clearance wording names the snapshot time while current wording stays current (1.798825ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '当前投影尚无清障确认'
+  - '快照时点的公开记录尚无清障确认'
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/test/client.test.mjs:178:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '当前投影尚无清障确认',
+    expected: '快照时点的公开记录尚无清障确认',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

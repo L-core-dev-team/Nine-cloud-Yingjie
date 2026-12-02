@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>映界伴随视窗 · R03 集成候选</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/companion.css"></head>
+<body>
+<header><strong>九霄 · 映界</strong><span>只读伴随 · R03 候选</span><a href="http://127.0.0.1:15175/">回到九霄行动</a></header>
+<main id="companion">
+  <section class="connection"><label for="save-id">九霄存档 ID</label><input id="save-id" autocomplete="off" spellcheck="false" placeholder="game-…"><button id="connect">读取存档</button><button id="refresh">刷新</button><p id="msg" role="status"></p></section>
+  <section id="read"><p id="where">尚未取得当前存档视图</p><h1 id="title">映界伴随视窗</h1><article id="text" aria-live="polite"></article></section>
+  <section id="scene" hidden><div class="bar"><h2>场景锚点</h2><span id="clock"></span></div><p id="clearance"></p><ul id="anchors"></ul><p id="empty-anchors">此处尚无可展示的事实锚点。</p></section>
+  <p id="capture-note">本窗口仅保留实际读到的场景。</p>
+  <section><div class="bar"><h2>回合记录</h2><button id="current" hidden>回到当前</button></div><nav id="history" aria-label="历史回合"></nav></section>
+  <details><summary>查看来源与边界</summary><p>场景是九霄公开 SceneSpec 的文字预览。历史场景只来自本窗口实际捕获，刷新页面后重新开始捕获。旧回合缺少场景快照时仅显示原正文；本入口未调用模型、生成图片或借用旧图片的适配批准。</p><pre id="diag"></pre></details>
+</main>
+<footer><span>未批准的跨仓集成候选</span><span>行动与存档仍由九霄管理</span></footer>
+<script type="module" src="/client.mjs"></script>
+</body></html>

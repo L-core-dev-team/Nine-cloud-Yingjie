@@ -1,0 +1,39 @@
+✔ I1 earlier-issued request may read a newer authority revision after the later request completes (8.713511ms)
+✔ I2 earlier-issued same-revision response can enrich null prose after publication without a new turn (1.973383ms)
+✔ I3 relaxing issue-order for one scope must not revive an invalidated session or another save (4.720728ms)
+✔ I4 current progress keeps captured history distinct from archive-only text and immutable original prose (3.883152ms)
+✔ I5 actual loopback proxy binds both reads to one captured cookie and rejects mixed public scopes before delivery (33.54918ms)
+✔ accepts actual authority save IDs and confines forwarding to two read-only endpoints (7.82515ms)
+✔ rejects non-loopback settings and does not accept a second endpoint configuration (1.576667ms)
+✔ rejects missing or duplicate sessions before any upstream request (0.901901ms)
+✔ same place and revision from another save or scope cannot pass the upstream reader (3.359068ms)
+✔ preserves historical facts while displaying only current authorized anchors (1.985651ms)
+✔ rejects old, future, cross-save or ambiguous archive bindings without publishing a partial view (3.12989ms)
+✔ authorization failure after a successful view prevents all delivery (0.676609ms)
+✔ scope is stable for the same session and changes across authenticated sessions (1.636415ms)
+✔ late responses and later-issued lower revisions cannot overwrite a current view (3.305098ms)
+✔ slow responses still make progress when a newer request has not completed (0.350878ms)
+✔ same-revision prose arrival updates its own record without discarding its scene (0.653735ms)
+✔ conflicting text or receipt identity cannot rewrite an already captured narrative (0.829785ms)
+✔ explicit historical selection survives current advancement and retired facts remain historical (1.14474ms)
+✔ archive-only old prose never acquires a scene reconstructed from the current view (0.30526ms)
+✔ switching saves at the same revision clears history, selection and outstanding responses (0.561559ms)
+✔ new authenticated scope can begin at a lower revision; a retired scope cannot return (0.428061ms)
+✔ a fresh read failure hides all views; an older failure cannot erase a newer successful read (0.397526ms)
+✔ a read failure invalidates every request already in flight, including later-issued tickets (0.509352ms)
+✔ an older same-revision reply can fill prose without replacing the newer scene presentation (0.409384ms)
+✔ the actual DOM consumer applies the order guard, preserves explicit history and clears denied content (12.768717ms)
+✔ a successful connection updates the reload URL and an old response cannot restore the old save (1.967795ms)
+✔ invalid input and denied connections do not replace the last successful save URL (1.099462ms)
+✔ historical clearance wording names the snapshot time while current wording stays current (1.219169ms)
+✔ loopback host serves the candidate page and allows only its fixed read locator (29.588714ms)
+✔ rejects foreign Host/Origin and cross-site reads before invoking upstream code (6.297195ms)
+✔ denied and unexpected upstream errors expose no upstream bodies or headers (3.091994ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 314.664607

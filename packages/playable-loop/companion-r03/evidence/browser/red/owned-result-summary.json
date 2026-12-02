@@ -1,0 +1,41 @@
+{
+  "startedAt": "2026-12-02T07:55:18.511Z",
+  "status": "FAIL",
+  "upstreamCheckout": {
+    "head": "b6ca59b9e0003203615e504c76c6b8cfd4eb5ac5",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519"
+  },
+  "externalModel": "NOT_RUN",
+  "generatedImage": "NOT_RUN",
+  "builtArtifacts": {
+    "sha256": "44fa8ec6dae381db3791f85a1d7e7200ebfa1844cbf22b2c43b6dd8ea63e7098",
+    "filesCount": 1088,
+    "sameFilesManifestAs": "../green/owned-result.json#builtArtifacts"
+  },
+  "companionHealth": {
+    "status": "UNAPPROVED_INTEGRATION_CANDIDATE",
+    "mode": "read-only-companion-r03"
+  },
+  "browserExit": {
+    "code": 1,
+    "signal": null
+  },
+  "error": "AssertionError [ERR_ASSERTION]: Browser journey failed; retain the complete browser result\n\n1 !== 0\n",
+  "mainHost": {
+    "mode": "--serve",
+    "startedAt": "2026-12-02T07:55:18.793Z",
+    "node": "v24.22.3",
+    "status": "PASS",
+    "postgres": "PostgreSQL 17.12 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit",
+    "origin": "http://127.0.0.1:15175",
+    "completedAt": "2026-12-02T07:56:03.558Z"
+  },
+  "ownedMainCleanupCompleted": true,
+  "upstreamHeadAfter": "b6ca59b9e0003203615e504c76c6b8cfd4eb5ac5",
+  "completedAt": "2026-12-02T07:56:08.584Z",
+  "derivation": {
+    "rawOwnedResultSha256": "50e0bfe0f56661b8d63939911d97814c249f0c4e04eb777797f81bbaa1498486",
+    "change": "Only the repeated built-artifact file list is replaced by its shared digest/count/reference; all browser assertions remain in the unmodified browser-result.json."
+  }
+}

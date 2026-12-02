@@ -1,0 +1,38 @@
+--- client.before-url-fix.mjs
++++ client.after-url-fix.mjs
+@@ -62,7 +62,8 @@
+   };
+ }
+ 
+-export function mountCompanion(document, { fetchImpl = fetch, interval = setInterval, location = globalThis.location } = {}) {
++export function mountCompanion(document, { fetchImpl = fetch, interval = setInterval, location = globalThis.location,
++  history: browserHistory = globalThis.history } = {}) {
+   const el = id => document.getElementById(id), session = createViewSession();
+   let saveId = new URLSearchParams(location.search).get("saveId") ?? "";
+   el("save-id").value = saveId;
+@@ -91,7 +92,9 @@
+       : "本窗口未捕获此回合的场景；这里只展示原正文。";
+     if (view) {
+       el("clock").textContent = view.spec.time.clock;
+-      el("clearance").textContent = view.spec.clearance === true ? "公开记录已确认清障" : "当前投影尚无清障确认";
++      el("clearance").textContent = past
++        ? (view.spec.clearance === true ? "快照时点的公开记录已确认清障" : "快照时点的公开记录尚无清障确认")
++        : (view.spec.clearance === true ? "公开记录已确认清障" : "当前投影尚无清障确认");
+       for (const anchor of view.spec.anchors.filter(anchor => anchor.kind === "fact")) {
+         const item = document.createElement("li"); item.textContent = anchor.label;
+         item.dataset.factId = anchor.factId; item.dataset.objectId = anchor.objectId; el("anchors").append(item);
+@@ -116,7 +119,13 @@
+       if (!validSave(saveId)) throw Error("INVALID_SAVE_ID");
+       const response = await fetchImpl("/api/companion/" + saveId, { credentials: "same-origin", cache: "no-store" });
+       if (!response.ok) throw Error("READ_UNAVAILABLE");
+-      if (session.accept(ticket, await response.json())) { el("msg").textContent = ""; render(); }
++      if (session.accept(ticket, await response.json())) {
++        // Persist only the successfully authorized selection. Failed connections
++        // and late responses from an old save cannot change the reload target.
++        if (new URLSearchParams(location.search).get("saveId") !== session.current.saveId)
++          browserHistory.replaceState(null, "", "/?saveId=" + session.current.saveId);
++        el("msg").textContent = ""; render();
++      }
+     } catch {
+       if (session.fail(ticket)) {
+         render(); el("msg").textContent = validSave(saveId)

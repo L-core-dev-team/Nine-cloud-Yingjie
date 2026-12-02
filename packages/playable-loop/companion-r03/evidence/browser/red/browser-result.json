@@ -1,0 +1,227 @@
+{
+  "status": "FAIL",
+  "startedAt": "2026-12-02T07:55:24.650Z",
+  "candidate": "UNAPPROVED_INTEGRATION_CANDIDATE",
+  "upstreamCheckout": {
+    "head": "b6ca59b9e0003203615e504c76c6b8cfd4eb5ac5",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519"
+  },
+  "externalModel": "NOT_RUN",
+  "generatedImage": "NOT_RUN",
+  "providerBoundary": "The owned upstream harness must disable providers; this runner checks deterministic narration on every action.",
+  "levels": [
+    "real main UI actions + authenticated HTTP + owner-provisioned PostgreSQL",
+    "real companion browser consuming the same save",
+    "one delayed, byte-identical real HTTP response"
+  ],
+  "checks": [
+    {
+      "name": "First real observation reaches companion; before=1 includes R1",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "firstView": {
+        "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+        "revision": 1,
+        "placeId": "loc_luhuadu",
+        "currentFacts": [
+          "clue_ferry_stuck"
+        ],
+        "knownFacts": [
+          "clue_ferry_stuck"
+        ],
+        "anchors": [
+          "clue_ferry_stuck"
+        ],
+        "clearance": false,
+        "observation": "ferry_aground"
+      },
+      "returnedRevisions": [
+        1
+      ]
+    },
+    {
+      "name": "Legal clearance changes current prose and removes the obsolete companion anchor",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "clearView": {
+        "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+        "revision": 4,
+        "placeId": "loc_luhuadu",
+        "currentFacts": [],
+        "knownFacts": [
+          "clue_ferry_stuck"
+        ],
+        "anchors": [],
+        "clearance": true,
+        "observation": "ferry_clear"
+      }
+    },
+    {
+      "name": "A delayed byte-identical R1 HTTP response cannot replace current R4",
+      "status": "PASS",
+      "level": "browser transport delay over a genuine authenticated HTTP response",
+      "heldRevision": 1,
+      "appliedRevision": 4,
+      "responseBodySha256": "b292b93c345721c20efde751ff06963243521eaae0e9dea6ff5fbad32ae69642",
+      "bodyUnmodified": true
+    },
+    {
+      "name": "Captured historical R1 keeps its original observation while current is clear",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "currentRevision": 4,
+      "selectedRevision": 1,
+      "historicalReceiptUnchanged": true,
+      "beforeBoundaryInclusive": true
+    },
+    {
+      "name": "Cross-place movement reaches the same companion scope",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "ridgeView": {
+        "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+        "revision": 5,
+        "placeId": "loc_wangqitai",
+        "currentFacts": [],
+        "knownFacts": [
+          "clue_ferry_stuck"
+        ],
+        "anchors": [],
+        "clearance": true,
+        "observation": null
+      }
+    },
+    {
+      "name": "Reload retains archive prose without inventing an uncaptured historical scene",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "currentRevision": 5,
+      "selectedRevision": 1,
+      "captureLifetime": "new page lifecycle after reload"
+    },
+    {
+      "name": "Switching to a second actual save resets selection and captures",
+      "status": "PASS",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "firstSave": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "secondSave": "game-87c3dcaccc0b7f799cb6edee8fbab48fc18d4a82c1fe824afc9d34a0a399aa98",
+      "previousRevision": 5,
+      "newRevision": 1,
+      "scopeChanged": true
+    },
+    {
+      "name": "Connecting a second save updates its URL and reloads that same save",
+      "status": "FAIL",
+      "level": "real UI + authenticated HTTP + PostgreSQL",
+      "expectedSave": "game-87c3dcaccc0b7f799cb6edee8fbab48fc18d4a82c1fe824afc9d34a0a399aa98",
+      "urlSaveBeforeReload": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "actualSaveAfterReload": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "actualRevisionAfterReload": 5
+    }
+  ],
+  "turns": [
+    {
+      "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "revision": 1,
+      "action": "观察渡船",
+      "observation": "ferry_aground",
+      "eventTypes": [
+        "observe.result"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "18f0999d0315af9f87d0dd0dee02096aa06eb6f2db545a4ff68cc903f12f0d5e",
+      "receiptSha256": "20303f5c3e149241067511b1f172450e311cfad538c5f08d4e3acd4737f46de0"
+    },
+    {
+      "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "revision": 2,
+      "action": "去渡口作业位",
+      "observation": null,
+      "eventTypes": [
+        "move.arrived"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "004843db259a752c0323489860d770a6d06a329891b4b14e82733fc9e26a8b00",
+      "receiptSha256": "2e4caf483cbee0add00fd540e45c7219aa63624c621af5782bf045237b2999ae"
+    },
+    {
+      "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "revision": 3,
+      "action": "赶走灰羽鸦",
+      "observation": null,
+      "eventTypes": [
+        "combat.resolved",
+        "quest.completed"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "5da3f3f41b458096dc48c251e446176722b0682b07b105befe6b0e40cf0b1427",
+      "receiptSha256": "e8d0b08dd93d48fb85ab2c34df505ccb38c8813de52e3b91dd62414efe899af6"
+    },
+    {
+      "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "revision": 4,
+      "action": "观察渡船",
+      "observation": "ferry_clear",
+      "eventTypes": [
+        "observe.result"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "be1529c62a75d18f58233b6b791fac773b773e3b0b753e26389b7b4fd9e170e3",
+      "receiptSha256": "9f18a136a38e1897e8cd9d2c5f8c30262aa6959a531a82438dceb3cd71a3f1da"
+    },
+    {
+      "saveId": "game-b976dc1fdb65164f1ea883d8534bd22763f15f97967584256e17126e7f53cf19",
+      "revision": 5,
+      "action": "去望气台",
+      "observation": null,
+      "eventTypes": [
+        "move.arrived"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "97dc995a0bcdc5178d62a03e7482c49d0bc291bdcd727a591c2b749767da052d",
+      "receiptSha256": "2289cd7e0bb4ec62aeb99d581f48968dcddf11215cc432f0325997cd3ac3601f"
+    },
+    {
+      "saveId": "game-87c3dcaccc0b7f799cb6edee8fbab48fc18d4a82c1fe824afc9d34a0a399aa98",
+      "revision": 1,
+      "action": "观察渡船",
+      "observation": "ferry_aground",
+      "eventTypes": [
+        "observe.result"
+      ],
+      "narrativeSource": "deterministic",
+      "narrativeSha256": "18f0999d0315af9f87d0dd0dee02096aa06eb6f2db545a4ff68cc903f12f0d5e",
+      "receiptSha256": "71c499b8b154f98912184a37b277ff9a5213a4ebf01c13a20a6420fb5e9da83c"
+    }
+  ],
+  "screenshots": [
+    "01-first-observation.png",
+    "02-cleared-current.png",
+    "02-main-cleared.png",
+    "03-captured-history.png",
+    "04-cross-place.png",
+    "05-archive-only-after-reload.png",
+    "06-second-save.png",
+    "07-save-selection-after-reload.png",
+    "failure-main.png",
+    "failure-companion.png"
+  ],
+  "pageErrors": [],
+  "companionSourceDigests": {
+    "adapter.mjs": "6a8a84899b63d301ff1fe4095b3ec0475e54f700dacf31e819761583719d565c",
+    "client.mjs": "d92f0f1cf21799d342ec7025a225739ea4df57a967aef4c085de33f252496e00",
+    "host.mjs": "6ffe786c9ce1573566814fc6327acc0553485a39900db7b9889841582e367ea1",
+    "candidate.json": "5052a5ff78b26138ac40e522f4fae48bfae0ccb65e3ff899dd9d08ebd0e38ee4",
+    "browser-journey.mjs": "0bc2a0f8b163394ffd0521f67936c0afddad2ba45da0e1a03ee86a38f7ec96ed"
+  },
+  "browser": "158.0.8127.0",
+  "sharedHttpOnlySessionEstablished": true,
+  "failure": {
+    "phase": "selected-save-url-and-reload",
+    "name": "Error",
+    "code": "JOURNEY_CHECK_FAILED",
+    "messageSha256": "f36a5bdbaad96031210cc06d58313c8b149ab8e1da695c4a4f50699a87df6589"
+  },
+  "completedAt": "2026-12-02T07:56:03.471Z"
+}

@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "round": 3,
+  "status": "LOCAL_VERIFIED_UNAPPROVED_CANDIDATE_NOT_DEPLOYED",
+  "baseline": {
+    "repository": "L-core-dev-team/Nine-cloud-Yingjie",
+    "head": "4d359921032866ed280137803401fd24be02ff3f",
+    "tree": "ab6b87f31add459078231a9cc53d13e1a46f9e52",
+    "targetBranch": "transcendence/r01-yingjie",
+    "previousPR": 3
+  },
+  "upstream": {
+    "status": "UNAPPROVED_INTEGRATION_CANDIDATE",
+    "upstreamRepository": "L-core-dev-team/Nine-cloud",
+    "upstreamTree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "upstreamReferenceCommit": "79dedeeac185d84abdf39c21a492ed048fbd87fd",
+    "upstreamSourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519",
+    "upstreamSources": [
+      "apps/web/src/tianguang/director.ts",
+      "apps/api/src/routes/games.ts",
+      "apps/api/src/services/authoritative-game.ts",
+      "apps/api/src/services/player-world-view.ts",
+      "apps/api/src/services/prologue-v12-observation.ts",
+      "apps/api/src/services/story-archive.ts",
+      "packages/scene/src/index.ts",
+      "packages/content/src/prologue-v12.ts",
+      "packages/content/src/canon-runtime-v1.1-candidate.json"
+    ],
+    "upstreamOrigin": "http://127.0.0.1:18745",
+    "upstreamUiOrigin": "http://127.0.0.1:15175",
+    "port": 15275,
+    "ruleVersion": "prologue-v1.2-transcendence-r02-candidate",
+    "canonVersion": "prologue-canon-v1.1-candidate",
+    "canonArtifactHash": "sha256:04ace8867f5c52e70529a6c0f9a6eaaf647e8ab33dbcc095bd7c83e1f0b88395"
+  },
+  "actualUpstreamCheckout": {
+    "head": "b6ca59b9e0003203615e504c76c6b8cfd4eb5ac5",
+    "tree": "b02395d4c4136814121cbe17f38a99df57afd04c",
+    "sourceDigest": "sha256:f0bc0822a95fe327f11d148b8b38136ff3b7db83a2c761eb6ca0caac210d1519"
+  },
+  "componentTests": {
+    "status": "PASS",
+    "implementer": 26,
+    "independentGroups": 5,
+    "total": 31,
+    "skipped": 0,
+    "log": "evidence/components/r03-companion-url-label-components-green.log",
+    "note": "Repeated runs and the three URL/label cases are included, not additional independent counts."
+  },
+  "independentCounterexamples": {
+    "initial": {
+      "passed": 3,
+      "failed": 2
+    },
+    "sameOriginalBytesAfterFix": {
+      "passed": 5,
+      "failed": 0
+    },
+    "expandedAssertionsWithinSameFiveGroups": {
+      "passed": 5,
+      "failed": 0
+    },
+    "scope": "real client/readView and local HTTP, synthetic public fixtures",
+    "manifest": "evidence/independent/manifest.json"
+  },
+  "browser": {
+    "red": {
+      "status": "FAIL",
+      "passed": 7,
+      "failed": 1,
+      "actions": 6,
+      "result": "evidence/browser/red/browser-result.json"
+    },
+    "green": {
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "First real observation reaches companion; before=1 includes R1",
+          "status": "PASS",
+          "level": "real UI + authenticated HTTP + PostgreSQL",
+          "firstView": {
+            "saveId": "game-2664b163340bff39b4b952b40d9d67594661b1b326d925d3f24b49fe530160c1",
+            "revision": 1,
+            "placeId": "loc_luhuadu",
+            "currentFacts": [
+              "clue_ferry_stuck"
+            ],
+            "knownFacts": [
+              "clue_ferry_stuck"
+            ],
+            "anchors": [
+              "clue_ferry_stuck"
+            ],
+            "clearance": false,
+            "observation": "ferry_aground"
+          },
+          "returnedRevisions": [
+            1
+          ]
+        },
+        {
+          "name": "Legal clearance changes current prose and removes the obsolete companion anchor",
+          "status": "PASS",
+          "level": "real UI + authenticated HTTP + PostgreSQL",
+          "clearView": {
+            "saveId": "game-2664b163340bff39b4b952b40d9d67594661b1b326d925d3f24b49fe530160c1",
+            "revision": 4,
+            "placeId": "loc_luhuadu",
+            "currentFacts": [],
+            "knownFacts": [
+              "clue_ferry_stuck"
+            ],
+            "anchors": [],
+            "clearance": true,
+            "observation": "ferry_clear"
+          }
+        },
+        {
+          "name": "A delayed byte-identical R1 HTTP response cannot replace current R4",
+          "status": "PASS",
+          "level": "browser transport delay over a genuine authenticated HTTP response",
+          "heldRevision": 1,
+          "appliedRevision": 4,
+          "responseBodySha256": "941e17ba431583e5c35065c1a994a589730e611531d24fd5d49911788ea91f22",
+          "bodyUnmodified": true
+        },
+        {
+          "name": "Captured historical R1 keeps its original observation while current is clear",
+          "status": "PASS",
+          "level": "real UI + authenticated HTTP + PostgreSQL",
+          "currentRevision": 4,
+          "selectedRevision": 1,
+          "historicalReceiptUnchanged": true,
+          "beforeBoundaryInclusive": true
+        },
+        {
+          "name": "Cross-place movement reaches the same companion scope",
+          "status": "PASS",
+          "level": "real UI + authenticated HTTP + PostgreSQL",
+          "ridgeView": {
+            "saveId": "game-2664b163340bff39b4b952b40d9d67594661b1b326d925d3f24b49fe530160c1",
+            "revision": 5,
+            "placeId": "loc_wangqitai",
+            "currentFacts": [],
+            "knownFacts": [
+              "clue_ferry_stuck"
+            ],
+            "anchors": [],
+            "clearance": true,
+            "observation": null
+          }
+        },
+        {
+          "name": "Reload retains archive prose without inventing an uncaptured historical scene",
+          "status": "PASS",
+          "level": "real UI + authenticated HTTP + PostgreSQL",
+          "currentRevision": 5,
+          "selectedRevision": 1,
+          "captureLifetime": "new page lifecycle after reload"
+        },
+        {
+          "name": "Switching to a second actual save resets selection and captures",
+          "status": "PASS",
+          "level": "real UI + authenticated HTTP + PostgreSQL",
+          "firstSave": "game-2664b163340bff39b4b952b40d9d67594661b1b326d925d3f24b49fe530160c1",
+          "secondSave": "game-3140c9613a6da3d54cca950f66f16575d8c3592d23bb109a563dd8ba4e9e1a2f",
+          "previousRevision": 5,
+          "newRevision": 1,
+          "scopeChanged": true
+        },
+        {
+          "name": "Connecting a second save updates its URL and reloads that same save",
+          "status": "PASS",
+          "level": "real UI + authenticated HTTP + PostgreSQL",
+          "expectedSave": "game-3140c9613a6da3d54cca950f66f16575d8c3592d23bb109a563dd8ba4e9e1a2f",
+          "urlSaveBeforeReload": "game-3140c9613a6da3d54cca950f66f16575d8c3592d23bb109a563dd8ba4e9e1a2f",
+          "actualSaveAfterReload": "game-3140c9613a6da3d54cca950f66f16575d8c3592d23bb109a563dd8ba4e9e1a2f",
+          "actualRevisionAfterReload": 1
+        },
+        {
+          "name": "Both real browser pages completed without uncaught page errors",
+          "status": "PASS",
+          "level": "browser runtime"
+        }
+      ],
+      "actions": 6,
+      "pageErrors": [],
+      "result": "evidence/browser/green/browser-result.json"
+    },
+    "scriptUnchanged": true,
+    "sourceDigests": {
+      "adapter.mjs": "6a8a84899b63d301ff1fe4095b3ec0475e54f700dacf31e819761583719d565c",
+      "client.mjs": "102ad0e896fbf1794acc558fd8562fc3fe8f1bd1be1516c2db156b24b5aa2e79",
+      "host.mjs": "6ffe786c9ce1573566814fc6327acc0553485a39900db7b9889841582e367ea1",
+      "candidate.json": "5052a5ff78b26138ac40e522f4fae48bfae0ccb65e3ff899dd9d08ebd0e38ee4",
+      "browser-journey.mjs": "0bc2a0f8b163394ffd0521f67936c0afddad2ba45da0e1a03ee86a38f7ec96ed"
+    },
+    "ownedResult": "evidence/browser/green/owned-result.json",
+    "builtArtifactsDigest": "44fa8ec6dae381db3791f85a1d7e7200ebfa1844cbf22b2c43b6dd8ea63e7098",
+    "builtArtifactsCount": 1088,
+    "cleanup": true
+  },
+  "setupFailure": {
+    "status": "SETUP_FAILURE",
+    "checks": 0,
+    "actions": 0,
+    "reason": "Separate executor calls did not share loopback. Reused owned host in one process tree for actual red/green journeys.",
+    "evidence": "evidence/browser/setup-failure/browser-result.json",
+    "cleanup": "evidence/browser/setup-failure/cleanup.json"
+  },
+  "notRunOrUnsupported": {
+    "externalModels": "NOT_RUN",
+    "generatedImages": "NOT_RUN",
+    "nativeYingjieImages": "NOT_RUN",
+    "historicalH3B2SFalseAdmission": "KNOWN_FAIL_UNCHANGED",
+    "productionDeployment": "NOT_RUN",
+    "humanExperienceComparison": "NOT_RUN",
+    "nonRootWorldGameplay": "UNSUPPORTED",
+    "reblockingGameplay": "UNSUPPORTED",
+    "lateLearningEarlierEventGameplay": "UNSUPPORTED",
+    "paginationUIBeyond100Stories": "NOT_IMPLEMENTED",
+    "persistentCapturedScenes": "NOT_IMPLEMENTED"
+  },
+  "commands": [
+    {
+      "name": "components",
+      "command": "R03_UPSTREAM_CHECKOUT=<main-root> node --test packages/playable-loop/companion-r03/test/*.test.mjs packages/playable-loop/companion-r03/independent.test.mjs",
+      "exitCode": 0
+    },
+    {
+      "name": "owned-browser-red-and-green",
+      "command": "NODE_ENV=test JIUXIAO_TEST_PG_BIN=<bin-dir> PLAYWRIGHT_BROWSER_EXECUTABLE=<chromium> PLAYWRIGHT_CHROMIUM_ARGS=<json-array> node packages/playable-loop/companion-r03/owned-journey.mjs <pinned-main-root> <new-output-dir>",
+      "redExitCode": 1,
+      "greenExitCode": 0
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "path": "evidence/browser/green/01-first-observation.png",
+      "bytes": 82289,
+      "sha256": "83496dee118adc6608cf531d672454b6daf79ed51176cfc359b20b90c0ee7054"
+    },
+    {
+      "path": "evidence/browser/green/02-cleared-current.png",
+      "bytes": 73238,
+      "sha256": "b8bb5e0b3c9e257274741ede6025625c32e11dff9ad43b5f5be7f843e245039c"
+    },
+    {
+      "path": "evidence/browser/green/03-captured-history.png",
+      "bytes": 85683,
+      "sha256": "5a3fa91ddc7930d6d27e6af3f00cb6664db8e6010145ee86c14e6a5b419f3d33"
+    },
+    {
+      "path": "evidence/browser/green/05-archive-only-after-reload.png",
+      "bytes": 72396,
+      "sha256": "c454d0dbfcce765bbc62df06ed645afdbb7b48f8f5acf2fff05382446fae6df7"
+    },
+    {
+      "path": "evidence/browser/green/07-save-selection-after-reload.png",
+      "bytes": 81526,
+      "sha256": "22435fbeb8071fe7a06b7a541d4c9e14be7f3ad37bdb43a229954e47a131e05d"
+    },
+    {
+      "path": "evidence/browser/green/browser-result.json",
+      "bytes": 8384,
+      "sha256": "52550ed5181e45ee90171b5e8cece6e3b91817fbb62ecc4233534756f3d3961e"
+    },
+    {
+      "path": "evidence/browser/green/browser.log",
+      "bytes": 807,
+      "sha256": "c5d17a687ef8be4e860922493d278e228b55bf301a5728e209f6fcee6aa55254"
+    },
+    {
+      "path": "evidence/browser/green/companion-host.log",
+      "bytes": 278,
+      "sha256": "18a4ae17cfc81870d249f28dae115c410e09cd3e0242d02e1fb5911f69426b9f"
+    },
+    {
+      "path": "evidence/browser/green/main-host-run.log",
+      "bytes": 350,
+      "sha256": "71f0fe39b1a66463e3f192913781408ba1ed3a7a681de1b3442e5926d9ef7d11"
+    },
+    {
+      "path": "evidence/browser/green/owned-result.json",
+      "bytes": 191051,
+      "sha256": "df6755bdd3162da7614adb5b26714a2234dbafc54dd0f9c8e85ce47d370837ae"
+    },
+    {
+      "path": "evidence/browser/red/01-first-observation.png",
+      "bytes": 83040,
+      "sha256": "024f6d0c11f07c9d5d3fca20970764c9fd9f3707e308dbc7a878ed46c038f18b"
+    },
+    {
+      "path": "evidence/browser/red/02-cleared-current.png",
+      "bytes": 73932,
+      "sha256": "f1f399a874a44750658f315a2417363adf1131f08145e5044ae9334652f1b609"
+    },
+    {
+      "path": "evidence/browser/red/03-captured-history.png",
+      "bytes": 85032,
+      "sha256": "cf89ec2841894cab0caefc5ce982635152caa4dda8d6b33f97027881605d8ce4"
+    },
+    {
+      "path": "evidence/browser/red/05-archive-only-after-reload.png",
+      "bytes": 73212,
+      "sha256": "ed61bc9653303d602cc7b377bd202f881f7e4453649ead0a07c01b7ddae710aa"
+    },
+    {
+      "path": "evidence/browser/red/07-save-selection-after-reload.png",
+      "bytes": 70532,
+      "sha256": "7779ff9cfc10d5f356bd9cdd288c3b9e180fedbb14910c743d6ac6c891584fb2"
+    },
+    {
+      "path": "evidence/browser/red/browser-result.json",
+      "bytes": 8497,
+      "sha256": "b722cfa611ab487a72d06d6ac80f1811e5cb72e3f01be651dabf57182dbf39a2"
+    },
+    {
+      "path": "evidence/browser/red/browser.log",
+      "bytes": 836,
+      "sha256": "cce58a6c7df2035352970916d6403d33d0b8552b74bf1f2d76ba169176e4e9ee"
+    },
+    {
+      "path": "evidence/browser/red/companion-host.log",
+      "bytes": 278,
+      "sha256": "18a4ae17cfc81870d249f28dae115c410e09cd3e0242d02e1fb5911f69426b9f"
+    },
+    {
+      "path": "evidence/browser/red/main-host-run.log",
+      "bytes": 350,
+      "sha256": "95f7311d4aec9552eab160d527d4bbcbb27d849feef5e3752b73675c01081dd1"
+    },
+    {
+      "path": "evidence/browser/red/owned-result-summary.json",
+      "bytes": 1645,
+      "sha256": "4ec6fcf3464c7ac76b2c856cac9b5f02e321d81b3d31257734bee100b0adfe3e"
+    },
+    {
+      "path": "evidence/browser/setup-failure/browser-result.json",
+      "bytes": 1799,
+      "sha256": "4b0c2b6cd376291d10c7effee13aa874188e86c671ea4d56d99c083f3900a58a"
+    },
+    {
+      "path": "evidence/browser/setup-failure/browser.log",
+      "bytes": 313,
+      "sha256": "c887c7650c64f211c5e1de50abbb6beac5eba75e04c567623df62c52d13b1825"
+    },
+    {
+      "path": "evidence/browser/setup-failure/cleanup.json",
+      "bytes": 552,
+      "sha256": "f5d25ece4ecbe6b97b18db94826f3542755eb26c0f1c4fb0dfc327a5111b4b10"
+    },
+    {
+      "path": "evidence/components/r03-companion-client-before-url-fix.mjs",
+      "bytes": 8224,
+      "sha256": "d92f0f1cf21799d342ec7025a225739ea4df57a967aef4c085de33f252496e00"
+    },
+    {
+      "path": "evidence/components/r03-companion-final-components-before-url.log",
+      "bytes": 3010,
+      "sha256": "3b4a34c18936c15b0cb80f33a2d15da1b52cead32177995c2294fe0b56a16f6b"
+    },
+    {
+      "path": "evidence/components/r03-companion-url-label-components-green.log",
+      "bytes": 3324,
+      "sha256": "d8ade5a1d38fd70764206bb362bd9f2f10c4625820ccc5a29d0c1d3711c316c6"
+    },
+    {
+      "path": "evidence/components/r03-companion-url-label-components-red.log",
+      "bytes": 2405,
+      "sha256": "cead16a2d175ceca5973751d8f038774173342d165240259aa17a624403c6f0b"
+    },
+    {
+      "path": "evidence/components/r03-companion-url-label-fix-metadata.json",
+      "bytes": 608,
+      "sha256": "0250d5a7f7b900d2374e9b30dd04853db5d8d826e7074033e5de4c98e6c37953"
+    },
+    {
+      "path": "evidence/components/r03-companion-url-label-fix.patch",
+      "bytes": 2397,
+      "sha256": "8e15ee81f9175a05dd22c0b050e10a65467f36cd79916f39d7f1503861c98389"
+    },
+    {
+      "path": "evidence/independent/independent-review.md",
+      "bytes": 6761,
+      "sha256": "314ff2590a36252daf77a504a5599d83494ead5dbd3fab4b592462d663001462"
+    },
+    {
+      "path": "evidence/independent/manifest.json",
+      "bytes": 2294,
+      "sha256": "ba370bc81f0d34942822305c797399aa038ceef55faa5d9381e82164f0107ca5"
+    },
+    {
+      "path": "evidence/independent/original-probe-from-final.patch",
+      "bytes": 1822,
+      "sha256": "c2fde981f25026e2f9ac79ced7b8f63cee99817f6e5834c61ba6b50f2f44befd"
+    },
+    {
+      "path": "evidence/independent/r03-companion-independent-green-original.json",
+      "bytes": 2742,
+      "sha256": "26ed6d93b85d990865edb9b4c1bded10e59035b5a3ed5435155035a664de1e1b"
+    },
+    {
+      "path": "evidence/independent/r03-companion-independent-green-original.log",
+      "bytes": 707,
+      "sha256": "9de3a817f7fefe2d8d4bba67c44e21b0ad8ec4a363e978be428923ccad129b16"
+    },
+    {
+      "path": "evidence/independent/r03-companion-independent-green.json",
+      "bytes": 2948,
+      "sha256": "6c91ba519a6738d955aa5de01a3cb6b6c2ccd3786d839539437fcf759e468917"
+    },
+    {
+      "path": "evidence/independent/r03-companion-independent-green.log",
+      "bytes": 707,
+      "sha256": "f58a29100afc79475518f99b4b2e4f2bd2cab8d6bd5e8c9da1e5692ffc962f6c"
+    },
+    {
+      "path": "evidence/independent/r03-companion-independent-red.json",
+      "bytes": 2742,
+      "sha256": "b85aad3efd2e47e426b3465c88f9e61da1161c89d807eae4ec254314c02daf95"
+    },
+    {
+      "path": "evidence/independent/r03-companion-independent-red.log",
+      "bytes": 2344,
+      "sha256": "2c0dd20cde4c6f123ed1e0eaf8baf5500fba2b181be9f2aff79e83a52d6f90c3"
+    },
+    {
+      "path": "evidence/independent/r03-companion-order-fix.patch",
+      "bytes": 3671,
+      "sha256": "476952d8e2ca0583f76f925c5196e4afdc7a26d3f530ec5b28b4c149ad31fc0c"
+    },
+    {
+      "path": "evidence/independent/red-fixture/adapter.mjs",
+      "bytes": 6830,
+      "sha256": "6a8a84899b63d301ff1fe4095b3ec0475e54f700dacf31e819761583719d565c"
+    },
+    {
+      "path": "evidence/independent/red-fixture/candidate.json",
+      "bytes": 983,
+      "sha256": "1de7628a311cefe4aa6dad14e97c3c3ad6f962c683f985e3ecb0a6fd5d073aa5"
+    },
+    {
+      "path": "evidence/independent/red-fixture/client.mjs",
+      "bytes": 7398,
+      "sha256": "6e66a930c351c6e714b38a3980d425549bf589da281183840ebe7ee0cacd3652"
+    },
+    {
+      "path": "evidence/independent/red-fixture/host.mjs",
+      "bytes": 3267,
+      "sha256": "6ffe786c9ce1573566814fc6327acc0553485a39900db7b9889841582e367ea1"
+    }
+  ]
+}

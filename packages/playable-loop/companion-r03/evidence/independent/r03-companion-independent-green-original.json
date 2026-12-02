@@ -1,0 +1,34 @@
+{
+  "classification": "EXPLICIT_FIXTURE_COMPONENT_AND_LOOPBACK_HTTP_ONLY",
+  "command": [
+    "node",
+    "--test",
+    "packages/playable-loop/companion-r03/independent.test.mjs"
+  ],
+  "upstreamCheckout": "/workspace/scratch/914b19e157a8/Nine-cloud-r03",
+  "exitCode": 0,
+  "before": {
+    "yingjieHead": "4d359921032866ed280137803401fd24be02ff3f",
+    "mainHead": "7e4d7ae1d2a7bd2eb65b597910e344fee1ee23cd",
+    "files": {
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/adapter.mjs": "6a8a84899b63d301ff1fe4095b3ec0475e54f700dacf31e819761583719d565c",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/client.mjs": "d92f0f1cf21799d342ec7025a225739ea4df57a967aef4c085de33f252496e00",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/host.mjs": "6ffe786c9ce1573566814fc6327acc0553485a39900db7b9889841582e367ea1",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/candidate.json": "1de7628a311cefe4aa6dad14e97c3c3ad6f962c683f985e3ecb0a6fd5d073aa5",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/independent.test.mjs": "c827b8704a2cc4ef73f4190aac172a98f256d57e6adaca52dab77aa1772197a7",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-r03/apps/web/src/tianguang/director.ts": "e7c1d3a6d8b9e18a1d22166746a579446ec3287139b8d0fb505d052c58a3cd25"
+    }
+  },
+  "after": {
+    "yingjieHead": "4d359921032866ed280137803401fd24be02ff3f",
+    "mainHead": "7e4d7ae1d2a7bd2eb65b597910e344fee1ee23cd",
+    "files": {
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/adapter.mjs": "6a8a84899b63d301ff1fe4095b3ec0475e54f700dacf31e819761583719d565c",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/client.mjs": "d92f0f1cf21799d342ec7025a225739ea4df57a967aef4c085de33f252496e00",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/host.mjs": "6ffe786c9ce1573566814fc6327acc0553485a39900db7b9889841582e367ea1",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/candidate.json": "1de7628a311cefe4aa6dad14e97c3c3ad6f962c683f985e3ecb0a6fd5d073aa5",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-Yingjie-r03/packages/playable-loop/companion-r03/independent.test.mjs": "c827b8704a2cc4ef73f4190aac172a98f256d57e6adaca52dab77aa1772197a7",
+      "/workspace/scratch/914b19e157a8/Nine-cloud-r03/apps/web/src/tianguang/director.ts": "e7c1d3a6d8b9e18a1d22166746a579446ec3287139b8d0fb505d052c58a3cd25"
+    }
+  }
+}

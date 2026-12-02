@@ -1,0 +1,61 @@
+--- client.before.mjs
++++ client.after.mjs
+@@ -6,36 +6,51 @@
+   let scope = null;
+   const captures = new Map(), stories = new Map(), retiredScopes = new Set();
+   const clear = () => { live = null; selected = null; scope = null; captures.clear(); stories.clear(); };
+-  const fresh = ticket => ticket.generation === generation && ticket.saveId === target && ticket.order >= applied;
++  const belongs = ticket => ticket.generation === generation && ticket.saveId === target;
++  const fresh = ticket => belongs(ticket) && ticket.order >= applied;
+   return {
+     begin(saveId) {
+       if (target !== saveId) { target = saveId; generation++; clear(); retiredScopes.clear(); }
+       return { saveId, generation, order: ++issued };
+     },
+     accept(ticket, next) {
+-      if (!fresh(ticket)) return false;
++      if (!belongs(ticket)) return false;
+       if (next?.saveId !== target || next.identity?.saveId !== target || !/^[0-9a-f]{64}$/.test(next.scope) ||
+         !Number.isSafeInteger(next.revision) || next.revision < 0) throw Error("RESPONSE_SCOPE_MISMATCH");
+       if (next.scope === scope && live && next.revision < live.revision) return false;
+-      if (next.scope !== scope && retiredScopes.has(next.scope)) return false;
++      if (next.scope !== scope && (!fresh(ticket) || retiredScopes.has(next.scope))) return false;
+       if (next.scope === scope) for (const item of next.story.items) {
+         const prior = stories.get(item.revision);
+         if (prior && (prior.turnId !== item.turnId || (prior.text !== null && item.text !== null && prior.text !== item.text)))
+           throw Error("HISTORY_RECEIPT_CONFLICT");
+       }
+-      applied = ticket.order;
++      const lateSameRevision = next.scope === scope && live?.revision === next.revision && ticket.order < applied;
++      applied = Math.max(applied, ticket.order);
+       if (scope !== next.scope) { if (scope) retiredScopes.add(scope); clear(); scope = next.scope; }
+-      live = structuredClone(next);
+-      captures.set(next.revision, { view: structuredClone(next.view), capturedAt: next.capturedAt });
++      // Issue order does not order the server's read points. A higher authority
++      // revision in this scope may advance even when its request was issued first.
++      // At the same revision, an older request may only enrich immutable prose;
++      // it cannot replace the newer scene presentation already displayed.
++      if (!lateSameRevision) {
++        live = structuredClone(next);
++        captures.set(next.revision, { view: structuredClone(next.view), capturedAt: next.capturedAt });
++      }
+       // Keep only presentations actually received by this window. A late old /view
+       // cannot backfill a revision after a newer current revision has been applied.
++      let enriched = false;
+       for (const item of next.story.items) {
+         const prior = stories.get(item.revision);
++        if (!prior || (prior.text === null && item.text !== null)) enriched = true;
+         stories.set(item.revision, structuredClone(item.text === null && prior?.text ? { ...item, text: prior.text } : item));
+       }
++      live.story.items = [...stories.values()].sort((a, b) => a.revision - b.revision);
++      return !lateSameRevision || enriched;
++    },
++    fail(ticket) {
++      if (!fresh(ticket)) return false;
++      applied = ticket.order; generation++; clear();
+       return true;
+     },
+-    fail(ticket) { if (!fresh(ticket)) return false; applied = ticket.order; clear(); return true; },
+     select(revision) {
+       if (revision !== null && !captures.has(revision) && !stories.has(revision)) return false;
+       selected = revision; return true;
