@@ -1,0 +1,73 @@
+{
+  "archive_id": "YJ-EXPERIMENT-ARCHIVE-01",
+  "algorithm": "sha256",
+  "scope": "本归档文件；不含自身。不代表原实验 ZIP、图像或张量已由整理者校验。",
+  "files": [
+    {
+      "path": "DATA.json",
+      "bytes": 203249,
+      "sha256": "45bdc172a1531d18d40bfe22bff92f24530f283d33814b9e15d3476e90d34d6b",
+      "git_blob_sha1": "dcee36553abdefe2dfd1216c61b575a6cd0eda7d"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 5668,
+      "sha256": "c6a4a4c7733df4acbbd1b89872da76fef08a11f87913cd22976dad10d083007a",
+      "git_blob_sha1": "0e47bc2cda3fec80bc9d2be396e71d7b129996b8"
+    },
+    {
+      "path": "HYPOTHESES-AND-FAILURES.md",
+      "bytes": 8803,
+      "sha256": "aadebd86ea118ec6831bc48212a4170d0d912062a159d05b8ca718002868fefb",
+      "git_blob_sha1": "788966b7a4c757ae9c01e8e0b7e6204fe868f862"
+    },
+    {
+      "path": "METRICS.csv",
+      "bytes": 91792,
+      "sha256": "6b6469aa2b05764f0ba18982bbce7cdf3ab535770387f2a582d928a9b1200420",
+      "git_blob_sha1": "4e48a069c79fb315397afba3b1c3d95ed6a5696a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4451,
+      "sha256": "99409085ad5e90d1d8751f76c0c6dc89263d5306a455d562644ab758865ded39",
+      "git_blob_sha1": "0ef71b4795ac7dc8ddcb56fa42dadecf6710a216"
+    },
+    {
+      "path": "S1-HISTORY.md",
+      "bytes": 9085,
+      "sha256": "00efce0e155a2b4409e95130041954e91ddce4e02c82d6ef5e209cc692fedc7d",
+      "git_blob_sha1": "eb9ca68f87da59b9f4f4bcc599848986d9c00b19"
+    },
+    {
+      "path": "S2-EXPERIMENT-REPORT.md",
+      "bytes": 18003,
+      "sha256": "828aedcb8657080175f5a829ca2ba02060987fed0296123eeb7b1ec7446d2387",
+      "git_blob_sha1": "6a273f5eee552fc64332bdba4e84098bd948557f"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 8944,
+      "sha256": "75496f8c3457159fe03b4d6e67dfcd0469459140a9d83b997105cfb780b72fd4",
+      "git_blob_sha1": "550bdd28ce9c77b86ae1e22e0235f9e5cfe2382e"
+    },
+    {
+      "path": "SUPPORTING-EXPERIMENTS.md",
+      "bytes": 28787,
+      "sha256": "46d784efab0832396052fff9bca247d12f993d6bd98e25a286cd645925906557",
+      "git_blob_sha1": "dee2957ec54868a6f688b8637d518d8c88423440"
+    },
+    {
+      "path": "evidence/DEV01-RECEIPT.md",
+      "bytes": 1804,
+      "sha256": "905b0bc45fb9dbfff06100172108e2086ab66b3ca82a36bd277e405a26025c5a",
+      "git_blob_sha1": "cb672834470baf59af83b9da4b4d146dccfd9edf"
+    },
+    {
+      "path": "evidence/DEV02-RECEIPT.md",
+      "bytes": 2169,
+      "sha256": "a83b22c88364b39bd1fe31fc5340bc31881062b1ec7cb052d1084c55edab3d6a",
+      "git_blob_sha1": "56d6b7b03ef35a9e8fa94e3facc475fa9f76a069"
+    }
+  ]
+}
