@@ -4,16 +4,16 @@
 
 ## 原件身份与保存状态
 
-| 样本 | 原文件名 | 字节数 | 整包 SHA-256 | Git blob SHA-1（预期） |
+| 样本 | 原文件名 | 字节数 | 整包 SHA-256 | Git blob SHA-1（已核验） |
 |---|---|---:|---|---|
-| dev01 | `yj-grounding-return-ru8mZvRa.zip` | 13021630 | `1e76882034dffcea44a9b1ae8fddf9d9f915b735a8551d74d7911ae6ea06fff5` | `1ba0ee5a2b24bcb4cfdc28153468dc4f61a310db` |
-| dev02 | `yj-dev02-return.zip` | 13043621 | `5dd7f27fdd3578b5fd79c4a7150339d915421c14f50e87bd0e0838768c0486e5` | `95b0fa6acea5d6e904d78266a3347ece262e689c` |
+| dev01 | [yj-grounding-return-ru8mZvRa.zip](yj-grounding-return-ru8mZvRa.zip) | 13021630 | `1e76882034dffcea44a9b1ae8fddf9d9f915b735a8551d74d7911ae6ea06fff5` | `1ba0ee5a2b24bcb4cfdc28153468dc4f61a310db` |
+| dev02 | [yj-dev02-return.zip](yj-dev02-return.zip) | 13043621 | `5dd7f27fdd3578b5fd79c4a7150339d915421c14f50e87bd0e0838768c0486e5` | `95b0fa6acea5d6e904d78266a3347ece262e689c` |
 
 两个原件均已在本次会话实际取得并完整校验。dev01 大小等于前序预期；整包 SHA-256 为本次计算，旧回执未披露完整摘要。dev02 大小和整包摘要均与执行端回执一致。
 
-**远端保存状态：本索引提交时，仅核验记录已进入 GitHub，二进制 ZIP 本体尚未提交。** 目标位置为本目录下上述两个原文件名，不重打包、不替换字节。远端后续应核实实际 Git blob 与上表预期值一致，或重新下载后重算 SHA-256；不能仅凭文件名宣布已上传。
+**远端保存状态：两个 ZIP 本体已由用户原样提交至本目录。** 上传提交 [`57619cdb03a78ffbe8f608f6553fa51aa49d5482`](https://github.com/L-core-dev-team/Nine-cloud-Yingjie/commit/57619cdb03a78ffbe8f608f6553fa51aa49d5482)。本次直接读取该提交的 GitHub Contents 目录元数据，两个 ZIP 的实际字节数和 Git blob SHA-1 均与上表原件记录完全一致。由此核实远端存储对象与本地校验原件相符；本轮未重新下载远端二进制 ZIP 另算 SHA-256。
 
-上级归档的原始报告、DATA.json、METRICS.csv 与 SHA256SUMS.json 是 523d8c6db5cff0415664c03d33033f537cb75f98 时点的历史快照。本增补以取得原件后的直接读数纠正其中未知项及耗时口径，不将历史快照静默改写成当时已经取得原件。
+上级归档的 DATA.json、METRICS.csv 与历史报告原有数据是 523d8c6db5cff0415664c03d33033f537cb75f98 时点的历史快照。当前 SHA256SUMS.json 已追加本次原件与索引校验摘要。本增补以取得原件后的直接读数纠正其中未知项及耗时口径，不将历史快照静默改写成当时已经取得原件。
 
 ## 本次独立文件核验
 
@@ -96,7 +96,7 @@ dev02:
 
 原件支持两次真实生成及保存生成期、后验特征的工程记录。当前新增证据不改变此前 dev01 A/B 均为 2/2，dev02 A/B/C 均为 0/2 的历史回执结论；本次未取得逐候选预测与代码，未复算这些结果。正式八场景仍为 NOT_RUN。
 
-后续应保存本目录两个 ZIP 的原始字节；如需完整复算，另补参考原图与掩码、锁定的匹配源码、候选与负控结果、金标和账单。没有必要重新租用 GPU 或重新生成这两张图。
+本目录两个 ZIP 已完成原件归档；如需完整复算，另补参考原图与掩码、锁定的匹配源码、候选与负控结果、金标和账单。没有必要重新租用 GPU 或重新生成这两张图。
 
 可在下载原件后执行（PowerShell）：
 ```powershell

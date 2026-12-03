@@ -1,7 +1,9 @@
 {
   "archive_id": "YJ-EXPERIMENT-ARCHIVE-01",
   "algorithm": "sha256",
-  "scope": "本归档文件；不含自身。不代表原实验 ZIP、图像或张量已由整理者校验。",
+  "scope": "本归档当前文件（不含自身）。两份原始 ZIP SHA-256 源自已读取本地原件，远端大小及 Git blob SHA-1 已核对；未重新下载远端 ZIP 计算 SHA-256。未变更的原汇总文件摘要沿用初次归档，新增/改写文本本次重新计算。",
+  "original_archive_commit": "523d8c6db5cff0415664c03d33033f537cb75f98",
+  "raw_upload_commit": "57619cdb03a78ffbe8f608f6553fa51aa49d5482",
   "files": [
     {
       "path": "DATA.json",
@@ -10,10 +12,40 @@
       "git_blob_sha1": "dcee36553abdefe2dfd1216c61b575a6cd0eda7d"
     },
     {
+      "path": "evidence/DEV01-RECEIPT.md",
+      "bytes": 1804,
+      "sha256": "905b0bc45fb9dbfff06100172108e2086ab66b3ca82a36bd277e405a26025c5a",
+      "git_blob_sha1": "cb672834470baf59af83b9da4b4d146dccfd9edf"
+    },
+    {
+      "path": "evidence/DEV02-RECEIPT.md",
+      "bytes": 2169,
+      "sha256": "a83b22c88364b39bd1fe31fc5340bc31881062b1ec7cb052d1084c55edab3d6a",
+      "git_blob_sha1": "56d6b7b03ef35a9e8fa94e3facc475fa9f76a069"
+    },
+    {
+      "path": "evidence/raw/README.md",
+      "bytes": 8370,
+      "sha256": "3d48ca54e497ee2559475fcd00734c851fa5fd7c8919e4864273dfcf21f25db0",
+      "git_blob_sha1": "bdbe333bfb746c82048ddb9bc40c8b798dce7f30"
+    },
+    {
+      "path": "evidence/raw/yj-dev02-return.zip",
+      "bytes": 13043621,
+      "sha256": "5dd7f27fdd3578b5fd79c4a7150339d915421c14f50e87bd0e0838768c0486e5",
+      "git_blob_sha1": "95b0fa6acea5d6e904d78266a3347ece262e689c"
+    },
+    {
+      "path": "evidence/raw/yj-grounding-return-ru8mZvRa.zip",
+      "bytes": 13021630,
+      "sha256": "1e76882034dffcea44a9b1ae8fddf9d9f915b735a8551d74d7911ae6ea06fff5",
+      "git_blob_sha1": "1ba0ee5a2b24bcb4cfdc28153468dc4f61a310db"
+    },
+    {
       "path": "HANDOFF.md",
-      "bytes": 5668,
-      "sha256": "c6a4a4c7733df4acbbd1b89872da76fef08a11f87913cd22976dad10d083007a",
-      "git_blob_sha1": "0e47bc2cda3fec80bc9d2be396e71d7b129996b8"
+      "bytes": 6332,
+      "sha256": "d4a59dbd54f43a9f78999913142ddd1da88501b8b1cfdc2e3baf5dd89ee8f2c5",
+      "git_blob_sha1": "8ac3e58c35322dddce0b7d8474c5f5a13c1f2a00"
     },
     {
       "path": "HYPOTHESES-AND-FAILURES.md",
@@ -29,9 +61,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 4451,
-      "sha256": "99409085ad5e90d1d8751f76c0c6dc89263d5306a455d562644ab758865ded39",
-      "git_blob_sha1": "0ef71b4795ac7dc8ddcb56fa42dadecf6710a216"
+      "bytes": 5305,
+      "sha256": "44ecf61d88f849d121f249d1dd99c1474b83ed9d583061e959e616a700f0c593",
+      "git_blob_sha1": "560571be358f7099466131df14a448b7f29e0229"
     },
     {
       "path": "S1-HISTORY.md",
@@ -41,33 +73,21 @@
     },
     {
       "path": "S2-EXPERIMENT-REPORT.md",
-      "bytes": 18003,
-      "sha256": "828aedcb8657080175f5a829ca2ba02060987fed0296123eeb7b1ec7446d2387",
-      "git_blob_sha1": "6a273f5eee552fc64332bdba4e84098bd948557f"
+      "bytes": 18470,
+      "sha256": "1cb6316a678584ca2e2614a09a44487e5dc2f793e4f486eccfe8967ee31754f3",
+      "git_blob_sha1": "d6da97fcf23ddea4f923dc53a9394656cc9ff952"
     },
     {
       "path": "SOURCES.md",
-      "bytes": 8944,
-      "sha256": "75496f8c3457159fe03b4d6e67dfcd0469459140a9d83b997105cfb780b72fd4",
-      "git_blob_sha1": "550bdd28ce9c77b86ae1e22e0235f9e5cfe2382e"
+      "bytes": 9757,
+      "sha256": "1bf2647ac92ad0407150e4d43807a0a98e83c27f0d4ffc0d45cfe530bc85a415",
+      "git_blob_sha1": "c16d7028248dd31e06a8cc516a62a1a15672fd7b"
     },
     {
       "path": "SUPPORTING-EXPERIMENTS.md",
       "bytes": 28787,
       "sha256": "46d784efab0832396052fff9bca247d12f993d6bd98e25a286cd645925906557",
       "git_blob_sha1": "dee2957ec54868a6f688b8637d518d8c88423440"
-    },
-    {
-      "path": "evidence/DEV01-RECEIPT.md",
-      "bytes": 1804,
-      "sha256": "905b0bc45fb9dbfff06100172108e2086ab66b3ca82a36bd277e405a26025c5a",
-      "git_blob_sha1": "cb672834470baf59af83b9da4b4d146dccfd9edf"
-    },
-    {
-      "path": "evidence/DEV02-RECEIPT.md",
-      "bytes": 2169,
-      "sha256": "a83b22c88364b39bd1fe31fc5340bc31881062b1ec7cb052d1084c55edab3d6a",
-      "git_blob_sha1": "56d6b7b03ef35a9e8fa94e3facc475fa9f76a069"
     }
   ]
 }
