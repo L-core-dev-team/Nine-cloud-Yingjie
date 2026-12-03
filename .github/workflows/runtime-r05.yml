@@ -1,0 +1,31 @@
+name: Yingjie R05 runtime
+
+on:
+  pull_request:
+    paths:
+      - 'packages/runtime-r05/**'
+      - '.github/workflows/runtime-r05.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/runtime-r05/**'
+      - '.github/workflows/runtime-r05.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  component-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # Use the same immutable action versions as the Nine-cloud workspace CI.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
+        with:
+          node-version: '24'
+      - name: Run dependency-free component tests
+        run: node --test packages/runtime-r05/test/*.test.mjs
