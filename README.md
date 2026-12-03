@@ -1,5 +1,27 @@
 # 九霄 · 映界
 
+## 当前运行入口 · PROJECT TRANSCENDENCE R05
+
+**可运行的跨仓视觉提供器候选，未合并、未部署。** 从 [packages/runtime-r05/README.md](packages/runtime-r05/README.md) 接续。该零依赖 ESM 模块导出 `projectVisual`，由主仓 `transcendence/r05-unified-runtime` 候选的 `apps/api/src/services/experience-providers.ts` 校验固定源码摘要后调用。
+
+主仓先在同一数据库快照读取已授权的公开状态、story 和行动建议，经 `GET /api/games/:saveId/experience` 与万象生机会一起交付主界面。映界只从这份公共快照产生 frame、plate、layers 和 caption；行动仍由主仓原事务、CAS、事件与回执处理。主界面负责认证 epoch、修订准入和真实图片生命周期。
+
+本候选维持 [R04 已审局部视觉范围](packages/playable-loop/companion-r04/REPORT.md)：指定 v1.2/Canon artifact、望气台 detail。堵塞近景须有当前可见见证；清障后退休旧石面鸟层，并明确注明鸟群新位置尚未呈现。没有新增美术或把该范围推广到完整现场、其它地点与镜位。
+
+本仓 8 项组件测试已本地通过，主仓真实 PostgreSQL/HTTP、浏览器与最终候选身份由 R05 主报告分层记录。[H3B2S 叙述作用域安全验收仍为 FAIL](docs/reports/YJ-P04-H3B2S-narrative-scope-safety-report.md)，R05 未把该解释器接入权威链，也没有修复或覆盖其历史失败。已有图片和研发成果、两位共同创作者权益与生产边界继续保留。
+
+Node 24 可直接运行，无需安装第三方依赖：
+
+```sh
+node --test packages/runtime-r05/test/*.test.mjs
+```
+
+[组件 CI](.github/workflows/runtime-r05.yml) 仅在运行模块、workflow 的相关 PR/主分支变动或手动触发时运行上述测试。远端 CI 是否完成以 GitHub Actions 的真实回执为准；组件绿灯不是新模型、图片质量、真实登录或生产验收。
+
+下方 P05 及更早记录、`docs/decisions.md`、`docs/task-sequence.md` 与旧任务书中的 PASS、PARTIAL、FAIL、NOT_RUN，仍描述各自日期、提交和实验范围。旧建仓文档中的「尚无实现」及早期「不跨仓」限制不描述本轮状态：第 5 轮用户已追加隔离候选中的三仓整合授权；费用、部署和许可证仍须相应权限。
+
+## 历史研发记录
+
 ## 2026-11-26 · P05_VISUAL_ROUTE_REPAIR_PASS
 
 双击 [Play-P05-Visual.cmd](packages/playable-loop/Play-P05-Visual.cmd) 接续原个人档。换序后可重新配图，第八回合还可继续。 [修整报告](docs/reports/YJ-P05-VISUAL-REPAIR-01-report.md)
