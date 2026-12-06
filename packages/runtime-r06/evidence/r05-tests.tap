@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: current blocked observation includes reviewed flock; public clearance retires old coordinates and describes incomplete bird rendering
+ok 1 - current blocked observation includes reviewed flock; public clearance retires old coordinates and describes incomplete bird rendering
+  ---
+  duration_ms: 2.080281
+  type: 'test'
+  ...
+# Subtest: unknown and remembered-only states do not acquire current blocked pictures; authorized negative knowledge still works
+ok 2 - unknown and remembered-only states do not acquire current blocked pictures; authorized negative knowledge still works
+  ---
+  duration_ms: 0.433069
+  type: 'test'
+  ...
+# Subtest: save/rule/Canon/artifact/root/revision/place/time must bind across outer view and SceneSpec
+ok 3 - save/rule/Canon/artifact/root/revision/place/time must bind across outer view and SceneSpec
+  ---
+  duration_ms: 0.455252
+  type: 'test'
+  ...
+# Subtest: all three public clearance witnesses must agree; duplicated/contradictory current facts fail closed
+ok 4 - all three public clearance witnesses must agree; duplicated/contradictory current facts fail closed
+  ---
+  duration_ms: 0.398038
+  type: 'test'
+  ...
+# Subtest: scope remains one reviewed place/detail and unchanged rule semantics; invalid solar positions never render
+ok 5 - scope remains one reviewed place/detail and unchanged rule semantics; invalid solar positions never render
+  ---
+  duration_ms: 0.305912
+  type: 'test'
+  ...
+# Subtest: same-revision late prose and unused private-shaped fields do not churn a picture or leak through token
+ok 6 - same-revision late prose and unused private-shaped fields do not churn a picture or leak through token
+  ---
+  duration_ms: 0.411398
+  type: 'test'
+  ...
+# Subtest: projection is immutable and input stays untouched; a former capture carries its own revision without becoming a new view
+ok 7 - projection is immutable and input stays untouched; a former capture carries its own revision without becoming a new view
+  ---
+  duration_ms: 0.481511
+  type: 'test'
+  ...
+# Subtest: invalid top-level values return an ineligible plan without inventing scope
+ok 8 - invalid top-level values return an ineligible plan without inventing scope
+  ---
+  duration_ms: 0.706383
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 81.745545
