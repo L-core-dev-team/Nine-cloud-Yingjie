@@ -13,3 +13,8 @@ export type VisualProjection = Readonly<{
       plate: string; layers: readonly Readonly<{ src: string; kind: 'flock'; alt: string; brightness: 1 }>[]; caption: string }>
 );
 export function projectVisual(experience: unknown, expectedIdentity?: VisualIdentity): VisualProjection;
+
+export type OmegaVisualPlan = Readonly<{eligible:false;reason:string}> | Readonly<{eligible:true;token:string;placeId:string;actorId:string;sourceEvent:string}>;
+export function projectOmegaVisual(experience:unknown,expectedScope:VisualIdentity & {deletionEpoch:number;visibilityPolicyVersion:string},
+  request:{sessionGeneration:number;sequence:number;taskId:string}):OmegaVisualPlan;
+export function acceptsOmegaVisual(token:unknown,currentPlan:OmegaVisualPlan):boolean;

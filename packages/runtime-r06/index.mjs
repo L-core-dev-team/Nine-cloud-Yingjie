@@ -94,3 +94,37 @@ export function projectVisual(experience, expectedIdentity) {
     eligible: true, reason: cleared ? 'PUBLIC_CLEARANCE' : 'CURRENT_BLOCKED_OBSERVATION',
     token, frame, plate, layers, caption });
 }
+
+const omega = Object.freeze({
+  ruleVersion:'omega-ferry-dev-v1', canonVersion:'omega-ferry-dev:067ce8db93cfe0105141c89755044ad09dfb2ad73a77dd6d4178edfc2abe211d',
+  canonArtifactHash:'sha256:ee4237a75d64729cdfba08937dc40f81855e59c90bd5c88fc4eb24e29a2a4572',visibilityPolicyVersion:'p1-n3-author-view-v1',
+});
+
+/** A public visual instruction for a witnessed speaker; image acquisition remains outside this adapter. */
+export function projectOmegaVisual(experience,expectedScope,request) {
+  const scope=experience?.scope, revision=experience?.revision;
+  if (!scope || !expectedScope || !same(scope,experience.identity) || !same(scope,expectedScope) ||
+      !Object.entries(omega).every(([k,v])=>scope[k]===v) || scope.branchId!=='root' ||
+      !integer(scope.deletionEpoch) || scope.deletionEpoch!==expectedScope.deletionEpoch ||
+      scope.visibilityPolicyVersion!==expectedScope.visibilityPolicyVersion ||
+      !integer(revision) || !integer(request?.sessionGeneration) || !integer(request?.sequence) || !string(request?.taskId))
+    return freeze({eligible:false,reason:'SCOPE_UNAVAILABLE'});
+  const visual=experience.visual;
+  if (visual?.worldRevision!==revision || visual.placeId!=='loc_luhuadu' || experience.view?.place?.id!==visual.placeId ||
+      !Array.isArray(visual.witnesses) || !Array.isArray(experience.story?.items)) return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
+  const witness=visual.witnesses.find(w=>w?.kind==='ferry-speaker' && w.actorId==='npc_cenjiu');
+  const item=witness && experience.story.items.find(row=>row?.presentation?.turnId===witness.turnId);
+  const p=item?.presentation;
+  if (!p || p.worldRevision!==revision || !integer(p.presentationRevision) || !same(scope,p.scope) ||
+      scope.deletionEpoch!==p.scope.deletionEpoch || scope.visibilityPolicyVersion!==p.scope.visibilityPolicyVersion ||
+      p.receiptDigest!==witness.receiptDigest || typeof p.receiptDigest!=='string' || !/^sha256:[a-f0-9]{64}$/.test(p.receiptDigest) ||
+      item.receipt?.resultingRevision!==revision || item.receipt?.decision?.status!=='accepted' ||
+      !item.receipt.decision.events.some(e=>e.id===witness.eventId && e.type==='omega.ferry.speech' && e.payload?.speaker===witness.actorId))
+    return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
+  const token=JSON.stringify([scope.saveId,scope.branchId,scope.deletionEpoch,scope.ruleVersion,scope.canonArtifactHash,
+    p.turnId,p.receiptDigest,revision,p.presentationRevision,request.sessionGeneration,request.sequence,request.taskId]);
+  return freeze({eligible:true,token,placeId:visual.placeId,actorId:witness.actorId,sourceEvent:witness.eventId});
+}
+export function acceptsOmegaVisual(callbackToken,currentPlan) {
+  return typeof callbackToken==='string' && currentPlan?.eligible===true && callbackToken===currentPlan.token;
+}
