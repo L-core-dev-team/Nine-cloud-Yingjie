@@ -17,6 +17,7 @@ const blockedFacts = new Set(['clue_ferry_stuck', 'clue_rockslide']);
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const string = (value, max = 200) => typeof value === 'string' && value.length > 0 && value.length <= max;
 const integer = value => Number.isSafeInteger(value) && value >= 0;
+const uuid = value => typeof value === 'string' && /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(value);
 const same = (a, b) => object(b) && identityKeys.every(key => a[key] === b[key]);
 const finite = value => typeof value === 'number' && Number.isFinite(value);
 function freeze(value) {
@@ -103,25 +104,47 @@ const omega = Object.freeze({
 /** A public visual instruction for a witnessed speaker; image acquisition remains outside this adapter. */
 export function projectOmegaVisual(experience,expectedScope,request) {
   const scope=experience?.scope, revision=experience?.revision;
-  if (!scope || !expectedScope || !same(scope,experience.identity) || !same(scope,expectedScope) ||
+  if (!object(experience) || experience.schemaVersion!==1 || !object(scope) || !object(expectedScope) ||
+      !string(scope.saveId,69) || !/^game-[a-f0-9]{64}$/.test(scope.saveId) ||
+      !same(scope,experience.identity) || !same(scope,expectedScope) ||
       !Object.entries(omega).every(([k,v])=>scope[k]===v) || scope.branchId!=='root' ||
       !integer(scope.deletionEpoch) || scope.deletionEpoch!==expectedScope.deletionEpoch ||
       scope.visibilityPolicyVersion!==expectedScope.visibilityPolicyVersion ||
       !integer(revision) || !integer(request?.sessionGeneration) || !integer(request?.sequence) || !string(request?.taskId))
     return freeze({eligible:false,reason:'SCOPE_UNAVAILABLE'});
   const visual=experience.visual;
+  const view=experience.view;
+  if (!object(view) || view.schemaVersion!==1 || !same(scope,view) || view.revision!==revision)
+    return freeze({eligible:false,reason:'SCOPE_UNAVAILABLE'});
   if (visual?.worldRevision!==revision || visual.placeId!=='loc_luhuadu' || experience.view?.place?.id!==visual.placeId ||
-      !Array.isArray(visual.witnesses) || !Array.isArray(experience.story?.items)) return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
-  const witness=visual.witnesses.find(w=>w?.kind==='ferry-speaker' && w.actorId==='npc_cenjiu');
-  const item=witness && experience.story.items.find(row=>row?.presentation?.turnId===witness.turnId);
+      !Array.isArray(visual.witnesses) || visual.witnesses.length>128 ||
+      !Array.isArray(experience.story?.items) || experience.story.items.length>20) return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
+  const witnesses=visual.witnesses.filter(w=>w?.kind==='ferry-speaker' && w.actorId==='npc_cenjiu');
+  if (witnesses.length!==1) return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
+  const witness=witnesses[0];
+  const items=experience.story.items.filter(row=>row?.presentation?.turnId===witness.turnId);
+  if (items.length!==1) return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
+  const item=items[0];
   const p=item?.presentation;
   if (!p || p.worldRevision!==revision || !integer(p.presentationRevision) || !same(scope,p.scope) ||
       scope.deletionEpoch!==p.scope.deletionEpoch || scope.visibilityPolicyVersion!==p.scope.visibilityPolicyVersion ||
-      p.receiptDigest!==witness.receiptDigest || typeof p.receiptDigest!=='string' || !/^sha256:[a-f0-9]{64}$/.test(p.receiptDigest) ||
-      item.receipt?.resultingRevision!==revision || item.receipt?.decision?.status!=='accepted' ||
-      !item.receipt.decision.events.some(e=>e.id===witness.eventId && e.type==='omega.ferry.speech' && e.payload?.speaker===witness.actorId))
+      p.receiptDigest!==witness.receiptDigest || typeof p.receiptDigest!=='string' || !/^sha256:[a-f0-9]{64}$/.test(p.receiptDigest))
     return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
-  const token=JSON.stringify([scope.saveId,scope.branchId,scope.deletionEpoch,scope.ruleVersion,scope.canonArtifactHash,
+  const receipt=item.receipt,decision=receipt?.decision,seen=new Set();
+  if (!object(receipt) || receipt.saveId!==scope.saveId || receipt.branchId!==scope.branchId ||
+      receipt.rulesVersion!==scope.ruleVersion || !uuid(receipt.idempotencyKey) || receipt.idempotencyKey!==p.turnId ||
+      receipt.resultingRevision!==revision || !object(decision) || decision.status!=='accepted' ||
+      !['success','legal_failure'].includes(decision.outcome) || decision.nextRevision!==revision ||
+      !Array.isArray(decision.events) || decision.events.length<1 || decision.events.length>128 ||
+      !decision.events.every(event=>{
+        if (!object(event) || !uuid(event.id) || seen.has(event.id) || event.saveId!==scope.saveId ||
+            event.branchId!==scope.branchId || event.ruleVersion!==scope.ruleVersion || event.source!=='RULES' ||
+            event.beforeRevision!==revision-1 || event.afterRevision!==revision) return false;
+        seen.add(event.id);return true;
+      }) || !decision.events.some(e=>e.id===witness.eventId && e.type==='omega.ferry.speech' && e.payload?.speaker===witness.actorId))
+    return freeze({eligible:false,reason:'NO_CURRENT_WITNESS'});
+  const token=JSON.stringify([scope.saveId,scope.branchId,scope.deletionEpoch,scope.ruleVersion,scope.canonVersion,
+    scope.canonArtifactHash,scope.visibilityPolicyVersion,
     p.turnId,p.receiptDigest,revision,p.presentationRevision,request.sessionGeneration,request.sequence,request.taskId]);
   return freeze({eligible:true,token,placeId:visual.placeId,actorId:witness.actorId,sourceEvent:witness.eventId});
 }
